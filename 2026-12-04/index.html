@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日新闻速览 · 12月4日</title>
+<style>
+:root{--bg:#f7f7f8;--fg:#1a1a1a;--card:#fff;--muted:#888;--muted2:#777;--faint:#aaa;--line:#f0f0f0;--chip:#f0f0f0;--chipfg:#666;--accent:#e5484d;--shadow:0 2px 12px rgba(0,0,0,.05);--border:#e5e5e5;--track:#eee}
+html[data-theme="paper"]{--bg:#F6F1E7;--fg:#3b2f25;--card:#FBF7EE;--muted:#8a7a66;--muted2:#6f6152;--faint:#a99a85;--line:#e8dfcd;--chip:#ece3d1;--chipfg:#6b5a46;--accent:#a0412d;--shadow:0 2px 10px rgba(90,60,20,.08);--border:#e2d7c2;--track:#e8dfcd}
+html[data-theme="green"]{--bg:#CCE8CF;--fg:#222;--card:#e3f2e4;--muted:#55665a;--muted2:#4a574d;--faint:#6f8274;--line:#bcd9bf;--chip:#c2dfc5;--chipfg:#3d4d41;--accent:#c0392b;--shadow:0 2px 10px rgba(30,70,40,.08);--border:#b4d3b7;--track:#bcd9bf}
+html[data-theme="oled"]{--bg:#000;--fg:#d6d6d6;--card:#000;--muted:#8a8a8a;--muted2:#9a9a9a;--faint:#666;--line:#1f1f1f;--chip:#161616;--chipfg:#a0a0a0;--accent:#ff5c61;--shadow:none;--border:#262626;--track:#262626}
+html[data-theme="oled"] section{border:1px solid #1f1f1f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;line-height:1.75;padding-bottom:120px;transition:background .2s,color .2s}
+.top{max-width:680px;margin:0 auto;padding:28px 18px 6px}
+.kicker{font-size:13px;color:var(--accent);font-weight:600;letter-spacing:.08em}
+h1{font-size:26px;margin:6px 0 4px}
+.sub{font-size:13px;color:var(--muted);margin:0}
+.hint{font-size:13px;color:var(--muted);margin:4px 0 0}
+main{max-width:680px;margin:0 auto;padding:0 18px}
+section{background:var(--card);border-radius:16px;padding:18px 18px 10px;margin:18px 0;box-shadow:var(--shadow)}
+section h2{font-size:17px;margin:0 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+article{padding:12px 4px;border-top:1px solid var(--line)}
+section article:first-of-type{border-top:none}
+article h3{font-size:15.5px;font-weight:400;margin:0;line-height:1.8}
+article h3 strong{font-weight:700}
+article .src{color:var(--faint);font-size:13.5px}
+article p.en{font-size:13.5px;color:var(--muted2);margin:8px 0 0;line-height:1.7}
+.meta{display:flex;align-items:center;gap:8px;margin-top:8px}
+.plat{font-size:12px;background:var(--chip);color:var(--chipfg);border-radius:6px;padding:2px 8px}
+.meta a{font-size:13px;color:var(--accent);text-decoration:none}
+.meta a:hover{text-decoration:underline}
+footer{max-width:680px;margin:24px auto 0;padding:0 18px;font-size:12px;color:var(--faint)}
+#theme-switch{max-width:680px;margin:0 auto;padding:12px 18px 0;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+#theme-switch button{font-size:12px;padding:4px 10px;border-radius:999px;cursor:pointer;border:1px solid #ccc}
+#theme-switch button[data-t="default"]{background:#f7f7f8;color:#1a1a1a}
+#theme-switch button[data-t="paper"]{background:#F6F1E7;color:#3b2f25;border-color:#d9ccb3}
+#theme-switch button[data-t="green"]{background:#CCE8CF;color:#222;border-color:#a9cfad}
+#theme-switch button[data-t="oled"]{background:#000;color:#d6d6d6;border-color:#444}
+#theme-switch button.on{outline:2px solid var(--accent);outline-offset:1px}
+</style>
+<script>(function(){var t=(location.search.match(/theme=(\w+)/)||[])[1]||localStorage.getItem("news-theme");if(t&&t!=="default")document.documentElement.dataset.theme=t})()</script>
+</head>
+<body>
+<div id="theme-switch"><button data-t="default">简洁白</button><button data-t="paper">羊皮纸</button><button data-t="green">豆沙绿</button><button data-t="oled">纯黑</button></div>
+<script>(function(){var r=document.documentElement,bs=document.querySelectorAll('#theme-switch button');function mark(){var c=r.dataset.theme||"default";bs.forEach(function(b){b.classList.toggle("on",b.dataset.t===c)})}bs.forEach(function(b){b.onclick=function(){var t=b.dataset.t;if(t==="default")delete r.dataset.theme;else r.dataset.theme=t;localStorage.setItem("news-theme",t);mark()}});mark()})()</script>
+<header class="top">
+  <div class="kicker">新闻速览 · 2026年12月4日 星期五</div>
+  <h1>今日新闻速览</h1>
+  <p class="sub">23 条 · Google 新闻 / Hacker News / BBC / Guardian / Al Jazeera / CNBC 抓取精选 · 中英双语</p>
+  <p class="hint">点右下角按钮可逐条朗读（可切换中文 / 中英）</p>
+<div style="margin-top:10px"><div style="font-size:13px;color:var(--muted);margin-bottom:4px">中英双语口播</div><audio controls preload="metadata" src="news.mp3" style="width:100%;height:40px"></audio></div><p class="hint" style="margin-top:6px"><a href="news.png" style="color:var(--accent)">长图</a> · <a href="../archive.html" style="color:var(--accent)">往期</a></p>
+</header>
+<main>
+<section><h2>AI / 科技</h2>
+<article><h3><strong>黄仁勋在参议院听证会受质询</strong>：<span class="sum">英伟达CEO黄仁勋出席美国参议院听证，就AI芯片走私问题受到两党议员严厉质询，并就私人关系问题致歉。</span> <span class="src">（BBC）</span></h3><p class="en">Nvidia CEO Jensen Huang faced harsh questioning from senators of both parties over AI chip smuggling and apologised over his personal affair.</p><div class="meta"><span class="plat">BBC</span><a href="https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&amp;at_campaign=rss" target="_blank">原文 →</a></div></article>
+<article><h3><strong>科技巨头联合呼吁升级抗量子加密</strong>：<span class="sum">在美国国家安全局发出警告后，多家科技巨头呼吁企业尽快采用更强的加密技术，以抵御量子计算威胁。</span> <span class="src">（CNBC）</span></h3><p class="en">After an NSA warning, tech giants urged companies to adopt stronger encryption to withstand quantum computing threats.</p><div class="meta"><span class="plat">CNBC</span><a href="https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html" target="_blank">原文 →</a></div></article>
+<article><h3><strong>特斯拉与SpaceX拟圣诞前宣布合并</strong>：<span class="sum">据CNBC消息人士称，特斯拉与SpaceX正在激烈谈判，目标是在圣诞节前就合并达成一致。</span> <span class="src">（CNBC）</span></h3><p class="en">Tesla and SpaceX are in heated talks and aim to agree on a merger by Christmas, sources told CNBC.</p><div class="meta"><span class="plat">CNBC</span><a href="https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html" target="_blank">原文 →</a></div></article>
+<article><h3><strong>中国拟规范人类与机器人情感关系</strong>：<span class="sum">中国提出新规草案，旨在防止人们爱上机器人，并限制过度的情感依赖，被外媒称为机器人伴侣“情感终止开关”。</span> <span class="src">（BBC）</span></h3><p class="en">China proposed rules to stop people falling in love with robots and curb excessive emotional dependence.</p><div class="meta"><span class="plat">BBC</span><a href="https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&amp;at_campaign=rss" target="_blank">原文 →</a></div></article>
+<article><h3><strong>亚马逊向蓝色起源购买120次发射</strong>：<span class="sum">亚马逊再向贝佐斯的蓝色起源购买120次卫星发射服务，此前已签下24次，火箭运力持续紧张。</span> <span class="src">（CNBC）</span></h3><p class="en">Amazon bought 120 more satellite launches from Blue Origin, on top of 24 already secured, amid a rocket capacity crunch.</p><div class="meta"><span class="plat">CNBC</span><a href="https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html" target="_blank">原文 →</a></div></article>
+</section>
+<section><h2>金融市场</h2>
+<article><h3><strong>比特币暴跌12%，量子安全担忧升温</strong>：<span class="sum">受量子计算威胁加密技术的担忧影响，比特币单日下跌约12%，加密行业承压。</span> <span class="src">（CNBC）</span></h3><p class="en">Bitcoin dropped 12% as worries grow that quantum computing could threaten cryptography.</p><div class="meta"><span class="plat">CNBC</span><a href="https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html" target="_blank">原文 →</a></div></article>
+<article><h3><strong>Strategy股价暴跌12%</strong>：<span class="sum">比特币跌至公司持仓成本线下方，塞勒旗下Strategy股价暴跌12%。</span> <span class="src">（新浪财经）</span></h3><p class="en">Bitcoin fell below Strategy&#x27;s purchase cost and the stock plunged 12%.</p><div class="meta"><span class="plat">新浪财经</span><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxPUWJkbHVaZkZiUTREOTRaUHNzVVNiX0VYLXJCRFhFblk1enJjalVSX2U1c0k4Y3haN2hQNUpMb3pxSTF3c1pYb19sZEhVUnBLclhZWFpLM2x2bXRZZFU3WWRldzkyVldERzNqc09TVWRaVXV0Zzk3MHRaamJYemllQ21FQUcyd3M?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>人民币中间价升至四年多高点</strong>：<span class="sum">12月3日人民币对美元中间价报6.7052，上调27个基点，创四年多来新高。</span> <span class="src">（上观新闻）</span></h3><p class="en">The yuan&#x27;s central parity rate hit 6.7052 per dollar, up 27 basis points, a four-year high.</p><div class="meta"><span class="plat">上观新闻</span><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Dd1VxYW5Hay1VMGkzN2UzeHE3Q01YYXZmb3FIMGZrYm9HaDV4c1hTTWJPQWNTbW1kNWw3dzlmY2VMQUtMRkN0SEttQlFfV2U5Q3A3dDRLbVA2Zw?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>伦敦富时100指数创收盘纪录</strong>：<span class="sum">欧洲股市连续第四日上涨，矿业和能源股领涨，伦敦富时100指数收于10,936.48点的纪录水平。</span> <span class="src">（新华网）</span></h3><p class="en">European stocks rose for a fourth day and London&#x27;s FTSE 100 closed at a record 10,936.48.</p><div class="meta"><span class="plat">新华网</span><a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxORGhDaXN3c2tjZWtseVlvZDhBWXVreUNCWjRMb0ZGWmtoQnA1bzdtNno2ZWxfLTBJbU9RZ01vNUN3bVdSZDFoZkVxcjRjMzJ3azQxcGpIcUJCel9kMTAwcWJPUDNkRnFhNFlGSmpqREluNWRXc1NncjJBTlVWOWpNeTNOY2pIbW5H?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>Anthropic涨8%升破发行价</strong>：<span class="sum">Anthropic股价上涨8%，收在111.50美元发行价之上，此前其完成了史上最大规模IPO。</span> <span class="src">（CNBC）</span></h3><p class="en">Anthropic rose 8% to close above its $111.50 debut price after the biggest IPO on record.</p><div class="meta"><span class="plat">CNBC</span><a href="https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html" target="_blank">原文 →</a></div></article>
+</section>
+<section><h2>国际时政</h2>
+<article><h3><strong>俄袭击基辅，购物中心被击中</strong>：<span class="sum">俄罗斯无人机和导弹袭击基辅，击中一处购物中心并造成人员死亡，德国和英国使馆受损。</span> <span class="src">（美国之音）</span></h3><p class="en">Russian drones and missiles hit Kyiv, striking a shopping centre and killing people, and damaging the German and British embassies.</p><div class="meta"><span class="plat">美国之音</span><a href="https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss" target="_blank">原文 →</a></div></article>
+<article><h3><strong>以色列组阁：艾森科特推进谈判</strong>：<span class="sum">以色列总理指定人选艾森科特推进组阁，面临周日截止期限，贝内特被指陷入孤立。</span> <span class="src">（半岛电视台）</span></h3><p class="en">Prime Minister-designate Gadi Eisenkot is pushing to form a government before a Sunday deadline, leaving Bennett isolated.</p><div class="meta"><span class="plat">半岛电视台</span><a href="https://www.aljazeera.com/video/newsfeed/2026/12/3/eisenkots-push-to-form-israel-government-leaves-bennett-isolated?traffic_source=rss" target="_blank">原文 →</a></div></article>
+<article><h3><strong>印度议会通过选区重划法案</strong>：<span class="sum">莫迪推动的选区重划法案获议会通过，被认为是印度最重大的选举改革之一，反对派警告这是权力攫取。</span> <span class="src">（BBC）</span></h3><p class="en">India&#x27;s parliament passed Modi&#x27;s delimitation bills, among its biggest electoral reforms; rivals warn of a power grab.</p><div class="meta"><span class="plat">BBC</span><a href="https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&amp;at_campaign=rss" target="_blank">原文 →</a></div></article>
+<article><h3><strong>挪威罢免诺贝尔和平奖委员会主席</strong>：<span class="sum">挪威执政党拒绝提名现任主席弗吕德内斯连任，这一罕见举动引发对奖项独立性的担忧。</span> <span class="src">（BBC）</span></h3><p class="en">Norway&#x27;s ruling party declined to renominate the Nobel Peace Prize committee chair, a rare move raising independence concerns.</p><div class="meta"><span class="plat">BBC</span><a href="https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&amp;at_campaign=rss" target="_blank">原文 →</a></div></article>
+</section>
+<section><h2>社会民生</h2>
+<article><h3><strong>厄尔尼诺创纪录，全球气温再攀新高</strong>：<span class="sum">联合国气象机构称，今年的厄尔尼诺是1950年有记录以来最强的，推动全球气温升至新高。</span> <span class="src">（BBC）</span></h3><p class="en">The UN weather agency said this year&#x27;s El Niño is the strongest since records began in 1950, pushing temperatures to new highs.</p><div class="meta"><span class="plat">BBC</span><a href="https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&amp;at_campaign=rss" target="_blank">原文 →</a></div></article>
+<article><h3><strong>深入推进基础教育高质量发展</strong>：<span class="sum">两办发布关于深入推进基础教育高质量发展的意见，评论称探索延长义务教育年限，落点仍是“上好学”。</span> <span class="src">（新京报）</span></h3><p class="en">Chinese authorities issued guidelines on high-quality basic education; commentary says extending compulsory education is about better schooling.</p><div class="meta"><span class="plat">新京报</span><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTZkhabXlKTW9TSmwwMjFTMHRMU3kxeV9HTU9jOFNGOE1ERURHc2MyWUh0eG03RVZQbjYxdTlTaFItTTdMZU14bG1PZXdGTUNxMFhiQ0pnek9LekpmWk9ETDNVbEU?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>南京大屠杀幸存者阮定东去世</strong>：<span class="sum">南京大屠杀幸存者阮定东去世，在世登记在册的幸存者仅剩19人。</span> <span class="src">（央广网）</span></h3><p class="en">Nanjing Massacre survivor Ruan Dingdong has died, leaving only 19 registered survivors.</p><div class="meta"><span class="plat">央广网</span><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE9neGl4Vzdha2ZqZ01JcVhwYVFielhLNHlOaVdHTFhMZFRhdDY3VVZvX01ZWlVYTmxqSk5uS2ktWWVvdURLaEJ6UDBKTW02NUhsUnVtSzQ0WWlCMUltenctR1djOVF1QQ?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>11月逾1.5万移民乘船抵加那利群岛</strong>：<span class="sum">11月共有创纪录的15,754名移民从西非乘船抵达西班牙加那利群岛。</span> <span class="src">（BBC）</span></h3><p class="en">A record 15,754 migrants reached Spain&#x27;s Canary Islands by boat from West Africa in November.</p><div class="meta"><span class="plat">BBC</span><a href="https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&amp;at_campaign=rss" target="_blank">原文 →</a></div></article>
+</section>
+<section><h2>文娱体育</h2>
+<article><h3><strong>张展硕打破尘封14年世界纪录</strong>：<span class="sum">北京短池游泳世锦赛上，张展硕打破尘封14年的世界纪录，世界泳联盛赞其创造历史。</span> <span class="src">（新浪网）</span></h3><p class="en">Zhang Zhanshuo broke a 14-year-old world record at the Beijing short-course worlds, praised by World Aquatics.</p><div class="meta"><span class="plat">新浪网</span><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE5EX3NqTFJJUmFsZ2RreVcwTnZxVW1Hc2ZYc2xoV01VNXRybi11QVdSc3ZEaDVmUlRIYUlIQmthcmtrN3prZkg0OE13LWJmN0F5a3JFUUthdmpTWF9jRFBielk4ZW1sNG1KRVUtV2RHaGV0ZFJfdThR?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>主持人那威因病去世，享年58岁</strong>：<span class="sum">知名主持人、演员那威因心血管疾病去世，享年58岁，中广联演员委员会致哀。</span> <span class="src">（上观新闻）</span></h3><p class="en">Well-known host and actor Na Wei died of cardiovascular disease at 58.</p><div class="meta"><span class="plat">上观新闻</span><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sdkxhcDN1R1hmejZCcS1OUFowQXA3MHVucm9mckZBczlpdExrRHozZEphRXV2bk1jZXZtNUNLNEZjcWloSGJaSlo2TnZaWExIcS1nMnk3OWw3QQ?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>谢娜AI写真风波</strong>：<span class="sum">摄影师致歉，谢娜全平台删除相关图文，律师称赔偿责任主要在摄影师。</span> <span class="src">（极目新闻）</span></h3><p class="en">The photographer apologised and Xie Na deleted the posts; a lawyer says liability mainly lies with the photographer.</p><div class="meta"><span class="plat">极目新闻</span><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IVDVKMXNJR2dua3J5VmVsZE52bnlSd1loZmJLX1VscTFYTExGa1VESnpnZ0J1M0lWcWsxNnVZTE5peU42UW5lcTF1d1NjeTk0ZkdSd29Ya0pJd2c?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>曼联降级危机，周六迎战考文垂</strong>：<span class="sum">曼联深陷保级争夺，周六对阵考文垂被视为必须取胜的一战。</span> <span class="src">（半岛电视台）</span></h3><p class="en">Manchester United, in a relegation scrap, face Coventry on Saturday in a must-win game.</p><div class="meta"><span class="plat">半岛电视台</span><a href="https://www.aljazeera.com/sports/2026/12/3/manchester-united-crisis-how-much-would-premier-league-relegation-cost?traffic_source=rss" target="_blank">原文 →</a></div></article>
+<article><h3><strong>吴孟达遗作定档12月31日</strong>：<span class="sum">吴孟达离世五年后，其遗作《骗我一辈子》定档12月31日上映。</span> <span class="src">（极目新闻）</span></h3><p class="en">Wu Mengda&#x27;s final film will be released on December 31, five years after his death.</p><div class="meta"><span class="plat">极目新闻</span><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UVnlMbWxhZy1YdG82dGVUQVJWX1lJNl9COWRqYzRRbWtSS0d3MnZ1d2RxemxHR3hIcVlzbXlqUVVEbmFVNlFGNGJWRVBMbzhDd25JTnVUQ2ZmbWc?oc=5" target="_blank">原文 →</a></div></article>
+</section>
+</main>
+<footer>数据来源：Google 新闻 / Hacker News / BBC / Guardian / Al Jazeera / CNBC，每日 07:30 生成</footer>
+<style>
+#tts-bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;
+ background:var(--card);border:1px solid var(--border);border-radius:14px;
+ padding:10px 14px;box-shadow:0 4px 20px rgba(0,0,0,.15);font-size:15px}
+#tts-row1{display:flex;align-items:center;gap:6px}
+#tts-bar button.tbtn{flex:0 0 auto;width:42px;height:42px;border-radius:50%;border:none;
+ background:var(--accent);color:#fff;font-size:17px;cursor:pointer}
+#tts-bar button.tbtn.ghost{background:#888}
+#tts-count{font-size:12px;color:var(--muted,#888);white-space:nowrap}
+#tts-bar select{font-size:12px;padding:6px 2px;border-radius:8px;border:1px solid var(--border,#e5e5e5);
+ background:var(--bg,#fff);color:inherit;margin-left:auto;max-width:64px}
+#tts-pbar{height:8px;border-radius:4px;background:var(--track,#eee);margin:10px 0 6px;cursor:pointer}
+#tts-pfill{height:100%;width:0%;border-radius:4px;background:var(--accent)}
+#tts-cur{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--muted,#666)}
+.reading{outline:3px solid var(--accent);outline-offset:2px;border-radius:8px}
+
+</style>
+
+<div id="tts-bar" style="display:none">
+ <div id="tts-row1">
+  <button class="tbtn" id="tts-prev" title="上一条">⏮</button>
+  <button class="tbtn" id="tts-play" title="播放/暂停">▶</button>
+  <button class="tbtn" id="tts-next" title="下一条">⏭</button>
+  <button class="tbtn ghost" id="tts-stop" title="停止">■</button>
+  <span id="tts-count">0 / 0</span>
+  <select id="tts-speed" title="语速">
+   <option value="0.8">0.8x</option><option value="1" selected>1x</option>
+   <option value="1.25">1.25x</option><option value="1.5">1.5x</option>
+  </select>
+  <select id="tts-mode" title="语言"><option value="zh">中文</option><option value="both">中英</option></select>
+ </div>
+ <div id="tts-pbar"><div id="tts-pfill"></div></div>
+ <div id="tts-cur">准备播放…</div>
+</div>
+<button id="tts-open" style="position:fixed;right:16px;bottom:16px;z-index:9999;width:56px;height:56px;border-radius:50%;border:none;background:#e5484d;color:#fff;font-size:24px;box-shadow:0 4px 16px rgba(0,0,0,.25);cursor:pointer" title="朗读">🔊</button>
+
+
+<script>(function(){
+var bar=document.getElementById('tts-bar'),openBtn=document.getElementById('tts-open'),
+    playBtn=document.getElementById('tts-play'),modeSel=document.getElementById('tts-mode'),
+    speedSel=document.getElementById('tts-speed'),curEl=document.getElementById('tts-cur'),
+    countEl=document.getElementById('tts-count'),pfill=document.getElementById('tts-pfill'),
+    pbar=document.getElementById('tts-pbar');
+var synth=window.speechSynthesis,idx=0,playing=false,zhVoice=null,gen=0;
+// 播放序列：按文档顺序，每个 section 先读组标题(h2)再读其 articles
+var units=[];
+var secs=document.querySelectorAll('section');
+if(secs.length>0){
+document.querySelectorAll('section').forEach(function(sec){
+  var h=sec.querySelector('h2');
+  if(h){
+    var ht=h.textContent.trim().replace(/([A-Za-z])(\d)/,'$1，$2');
+    units.push({el:h,kind:'h',zh:ht,en:''});
+  }
+  sec.querySelectorAll('article').forEach(function(a){
+    var t=texts(a);units.push({el:a,kind:'a',zh:t.zh,en:t.en});
+  });
+});
+}else{
+units=[...document.querySelectorAll('article')].map(function(a){var t=texts(a);return {el:a,kind:'a',zh:t.zh,en:t.en};});
+}
+var totalArts=units.filter(u=>u.kind==='a').length;
+function pickVoice(){
+  var vs=synth.getVoices().filter(v=>v.lang&&v.lang.toLowerCase().indexOf('zh')===0);
+  zhVoice=vs.find(v=>v.lang.toLowerCase().indexOf('cn')>0)||vs[0]||null;
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;}
+function texts(a){
+  var zh=(a.querySelector('h3')||{}).textContent||'';
+  var en=(a.querySelector('p.en')||{}).textContent||'';
+  return {zh:zh.trim(),en:en.trim()};
+}
+function utter(t,lang,voice,done){
+  var u=new SpeechSynthesisUtterance(t);u.lang=lang;u.rate=parseFloat(speedSel.value)||1;
+  if(voice)u.voice=voice;
+  u.onend=done;u.onerror=done;synth.speak(u);
+}
+function mark(i){
+  document.querySelectorAll('.reading').forEach(e=>e.classList.remove('reading'));
+  var u=units[i];if(!u)return;
+  u.el.classList.add('reading');
+  u.el.scrollIntoView({behavior:'smooth',block:'center'});
+  curEl.textContent=u.zh||u.en;
+  var artsDone=units.slice(0,i+1).filter(x=>x.kind==='a').length;
+  countEl.textContent=artsDone+' / '+totalArts;
+  pfill.style.width=((i+1)/units.length*100).toFixed(1)+'%';
+}
+function speakSeq(seq,k,g,done){
+  if(g!==gen||!playing)return;
+  if(k>=seq.length){done();return;}
+  var s=seq[k];
+  utter(s.t,s.lang,s.v,function(){speakSeq(seq,k+1,g,done);});
+}
+function speakAt(i,g){
+  if(g!==gen||!playing)return;
+  if(i>=units.length){finish();return;}
+  idx=i;mark(i);
+  var u=units[i];
+  var seq=(modeSel.value==='both'&&u.en&&u.en!==u.zh)
+    ?[{t:u.zh,lang:'zh-CN',v:zhVoice},{t:u.en,lang:'en-US',v:null}]
+    :[{t:u.zh||u.en,lang:'zh-CN',v:zhVoice}];
+  speakSeq(seq,0,g,function(){speakAt(i+1,g);});
+}
+function go(i){
+  gen++;
+  if(synth)synth.cancel();
+  idx=Math.max(0,Math.min(units.length-1,i));
+  if(playing){speakAt(idx,gen);}
+  else{mark(idx);}
+}
+function finish(){
+  playing=false;playBtn.textContent='▶';curEl.textContent='播放结束';
+}
+function fullStop(){
+  gen++;playing=false;idx=0;
+  if(synth)synth.cancel();
+  playBtn.textContent='▶';
+  document.querySelectorAll('.reading').forEach(e=>e.classList.remove('reading'));
+  curEl.textContent='准备播放…';countEl.textContent='0 / '+totalArts;pfill.style.width='0%';
+}
+playBtn.onclick=function(){
+  if(!synth){curEl.textContent='浏览器不支持朗读';return;}
+  if(playing){playing=false;gen++;synth.pause();playBtn.textContent='▶';}
+  else{
+    playing=true;playBtn.textContent='⏸';
+    if(synth.paused&&synth.pending!==false){synth.resume();}
+    else{gen++;speakAt(idx>=units.length?0:idx,gen);}
+  }
+};
+document.getElementById('tts-prev').onclick=function(){go(idx-1);};
+document.getElementById('tts-next').onclick=function(){go(idx+1);};
+document.getElementById('tts-stop').onclick=fullStop;
+pbar.onclick=function(e){
+  var r=pbar.getBoundingClientRect();
+  var ratio=Math.max(0,Math.min(1,(e.clientX-r.left)/r.width));
+  go(Math.floor(ratio*units.length));
+};
+openBtn.onclick=function(){
+  var show=bar.style.display==='none';
+  bar.style.display=show?'block':'none';openBtn.style.display=show?'none':'block';
+  if(!show)fullStop();
+};
+countEl.textContent='0 / '+totalArts;
+})();</script>
+
+</body>
+</html>
