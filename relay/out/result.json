@@ -1,1 +1,1 @@
-{"relay_key": "2026-12-07", "triggered_at": 1796599878, "job_start": 1796599886, "queue_seconds": 8, "segments": 58, "failed": 0, "retries": 0, "short": 0, "tts_seconds": 164.1, "mp3_seconds": 469.5, "mp3_mb": 3.76, "done_at": 1796600070}
+{"relay_key": "2026-12-09", "triggered_at": 1796772693, "job_start": 1796772702, "queue_seconds": 9, "segments": 50, "failed": 0, "retries": 0, "short": 0, "tts_seconds": 86.6, "mp3_seconds": 389.4, "mp3_mb": 3.12, "done_at": 1796772814}
