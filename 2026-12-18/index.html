@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日新闻速览 · 12月18日</title>
+<style>
+:root{--bg:#f7f7f8;--fg:#1a1a1a;--card:#fff;--muted:#888;--muted2:#777;--faint:#aaa;--line:#f0f0f0;--chip:#f0f0f0;--chipfg:#666;--accent:#e5484d;--shadow:0 2px 12px rgba(0,0,0,.05);--border:#e5e5e5;--track:#eee}
+html[data-theme="paper"]{--bg:#F6F1E7;--fg:#3b2f25;--card:#FBF7EE;--muted:#8a7a66;--muted2:#6f6152;--faint:#a99a85;--line:#e8dfcd;--chip:#ece3d1;--chipfg:#6b5a46;--accent:#a0412d;--shadow:0 2px 10px rgba(90,60,20,.08);--border:#e2d7c2;--track:#e8dfcd}
+html[data-theme="green"]{--bg:#CCE8CF;--fg:#222;--card:#e3f2e4;--muted:#55665a;--muted2:#4a574d;--faint:#6f8274;--line:#bcd9bf;--chip:#c2dfc5;--chipfg:#3d4d41;--accent:#c0392b;--shadow:0 2px 10px rgba(30,70,40,.08);--border:#b4d3b7;--track:#bcd9bf}
+html[data-theme="oled"]{--bg:#000;--fg:#d6d6d6;--card:#000;--muted:#8a8a8a;--muted2:#9a9a9a;--faint:#666;--line:#1f1f1f;--chip:#161616;--chipfg:#a0a0a0;--accent:#ff5c61;--shadow:none;--border:#262626;--track:#262626}
+html[data-theme="oled"] section{border:1px solid #1f1f1f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;line-height:1.75;padding-bottom:120px;transition:background .2s,color .2s}
+.top{max-width:680px;margin:0 auto;padding:28px 18px 6px}
+.kicker{font-size:13px;color:var(--accent);font-weight:600;letter-spacing:.08em}
+h1{font-size:26px;margin:6px 0 4px}
+.sub{font-size:13px;color:var(--muted);margin:0}
+.hint{font-size:13px;color:var(--muted);margin:4px 0 0}
+main{max-width:680px;margin:0 auto;padding:0 18px}
+section{background:var(--card);border-radius:16px;padding:18px 18px 10px;margin:18px 0;box-shadow:var(--shadow)}
+section h2{font-size:17px;margin:0 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+article{padding:12px 4px;border-top:1px solid var(--line)}
+section article:first-of-type{border-top:none}
+article h3{font-size:15.5px;font-weight:400;margin:0;line-height:1.8}
+article h3 strong{font-weight:700}
+article .src{color:var(--faint);font-size:13.5px}
+article p.en{font-size:13.5px;color:var(--muted2);margin:8px 0 0;line-height:1.7}
+.meta{display:flex;align-items:center;gap:8px;margin-top:8px}
+.plat{font-size:12px;background:var(--chip);color:var(--chipfg);border-radius:6px;padding:2px 8px}
+.meta a{font-size:13px;color:var(--accent);text-decoration:none}
+.meta a:hover{text-decoration:underline}
+footer{max-width:680px;margin:24px auto 0;padding:0 18px;font-size:12px;color:var(--faint)}
+#theme-switch{max-width:680px;margin:0 auto;padding:12px 18px 0;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+#theme-switch button{font-size:12px;padding:4px 10px;border-radius:999px;cursor:pointer;border:1px solid #ccc}
+#theme-switch button[data-t="default"]{background:#f7f7f8;color:#1a1a1a}
+#theme-switch button[data-t="paper"]{background:#F6F1E7;color:#3b2f25;border-color:#d9ccb3}
+#theme-switch button[data-t="green"]{background:#CCE8CF;color:#222;border-color:#a9cfad}
+#theme-switch button[data-t="oled"]{background:#000;color:#d6d6d6;border-color:#444}
+#theme-switch button.on{outline:2px solid var(--accent);outline-offset:1px}
+</style>
+<script>(function(){var t=(location.search.match(/theme=(\w+)/)||[])[1]||localStorage.getItem("news-theme");if(t&&t!=="default")document.documentElement.dataset.theme=t})()</script>
+</head>
+<body>
+<div id="theme-switch"><button data-t="default">简洁白</button><button data-t="paper">羊皮纸</button><button data-t="green">豆沙绿</button><button data-t="oled">纯黑</button></div>
+<script>(function(){var r=document.documentElement,bs=document.querySelectorAll('#theme-switch button');function mark(){var c=r.dataset.theme||"default";bs.forEach(function(b){b.classList.toggle("on",b.dataset.t===c)})}bs.forEach(function(b){b.onclick=function(){var t=b.dataset.t;if(t==="default")delete r.dataset.theme;else r.dataset.theme=t;localStorage.setItem("news-theme",t);mark()}});mark()})()</script>
+<header class="top">
+  <div class="kicker">新闻速览 · 2026年12月18日 星期五</div>
+  <h1>今日新闻速览</h1>
+  <p class="sub">23 条 · Google 新闻 / Hacker News / BBC / Guardian / Al Jazeera / CNBC 抓取精选 · 中英双语</p>
+  <p class="hint">点右下角按钮可逐条朗读（可切换中文 / 中英）</p>
+<div style="margin-top:10px"><div style="font-size:13px;color:var(--muted);margin-bottom:4px">中英双语口播</div><audio controls preload="metadata" src="news.mp3" style="width:100%;height:40px"></audio></div><p class="hint" style="margin-top:6px"><a href="news.png" style="color:var(--accent)">长图</a> · <a href="../archive.html" style="color:var(--accent)">往期</a></p>
+</header>
+<main>
+<section><h2>AI / 科技</h2>
+<article><h3><strong>海光信息发布深算四号</strong>：<span class="sum">海光信息发布深算四号，业内称其意味着训练级国产算力有望突破，国产算力生态建设再进一步。</span> <span class="src">（中财网）</span></h3><p class="en">Hygon released its Shensuan-4 chip, which industry watchers say could bring domestic training-grade computing power within reach.</p><div class="meta"><span class="plat">中财网</span><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MZEpYdkVyaXhGQl9fczlHZ2Fsekd5M3BWY0tEcGd3czFOaXU2S0FYYnlPWWc3RVREelpNUWNHRlhIWVRpZjU2bXhKZXdWSzZaRTlGaGNn?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>美光业绩超预期，AI存储火热</strong>：<span class="sum">美光财季业绩超出预期，AI带动存储需求旺盛，长期合同已锁定至2031年。</span> <span class="src">（财联社）</span></h3><p class="en">Micron beat expectations as AI drove strong memory demand, with long-term contracts already locked in through 2031.</p><div class="meta"><span class="plat">财联社</span><a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE5qWk5abnJkMnV2aDdoeVZ5WU9rWlRiSWlQanIyRUc1WklXNDBkcDZadWlsVGtfSDRDb3FZTTZMd0JBb21WeE9nOA?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>新闻周刊起诉OpenAI侵权</strong>：<span class="sum">新闻周刊起诉OpenAI，指控其在训练模型时侵犯版权，OpenAI面临的相关诉讼持续增加。</span> <span class="src">（Al Jazeera）</span></h3><p class="en">Newsweek sued OpenAI for copyright infringement in training its models, adding to the legal challenges the company faces.</p><div class="meta"><span class="plat">Al Jazeera</span><a href="https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss" target="_blank">原文 →</a></div></article>
+<article><h3><strong>TikTok被欧盟罚款约19亿欧元</strong>：<span class="sum">欧盟委员会认定TikTok应用设计存在成瘾性危害，对其罚款约19亿欧元，并要求停止成瘾功能。</span> <span class="src">（CNBC）</span></h3><p class="en">The European Commission fined TikTok about 1.9 billion euros over harmful addictive design and told it to stop such features.</p><div class="meta"><span class="plat">CNBC</span><a href="https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html" target="_blank">原文 →</a></div></article>
+<article><h3><strong>Anthropic推出新语音功能</strong>：<span class="sum">Anthropic发布新的语音功能，其中“quick write”可让用户用说话代替打字，距OpenAI类似发布仅数天。</span> <span class="src">（CNBC）</span></h3><p class="en">Anthropic unveiled new voice features, including quick write, which lets users talk instead of type, days after a similar OpenAI launch.</p><div class="meta"><span class="plat">CNBC</span><a href="https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html" target="_blank">原文 →</a></div></article>
+</section>
+<section><h2>金融市场</h2>
+<article><h3><strong>美股三大指数集体大涨</strong>：<span class="sum">纽约股市三大股指大幅上涨，纳指涨超4%，英伟达等AI股强势反弹。</span> <span class="src">（中财网）</span></h3><p class="en">US stocks rallied sharply, with the Nasdaq up more than 4% as Nvidia and other AI shares rebounded.</p><div class="meta"><span class="plat">中财网</span><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFT1FONk9oR3ZKbnczRFFPZFBVRnhHamVjX05pdlNhWGZrRlRBU1hieUxObHJ0QWdwWHp6VnlUZWFlcl93S3VocS1HX3hGMWZUYWVHdGJB?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>欧洲央行年内第三次加息</strong>：<span class="sum">欧洲央行上调三大关键利率25个基点，为年内第三次加息，能源冲击使通胀压力持续。</span> <span class="src">（中财网）</span></h3><p class="en">The ECB raised its three key rates by 25 basis points, its third hike this year, as the energy shock keeps inflation pressure high.</p><div class="meta"><span class="plat">中财网</span><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9CbUp5cUQ0MlNtcXZ1M2ZxVWs2U0RxdUJpUG9PdldpeEltbGI5SDFNXzJveG1JT04tc29fRlJuZmtIbUxPMWRQZ01FM2QwcTFtaWhoM1FzdlRLckJlUkRHaVRfaExRazlzTkk2c3l5UUdaYUNSbnc?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>伊朗袭击油轮，油价大涨4%</strong>：<span class="sum">伊朗升级对中东油轮的袭击，至少五艘油轮在波斯湾等海域遇袭，国际油价上涨约4%。</span> <span class="src">（CNBC）</span></h3><p class="en">Oil jumped about 4% as Iran escalated attacks on Middle East tankers, with at least five hit in the Persian Gulf region.</p><div class="meta"><span class="plat">CNBC</span><a href="https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html" target="_blank">原文 →</a></div></article>
+<article><h3><strong>耐克业绩不及预期</strong>：<span class="sum">耐克第二财季盈利和营收均低于市场预期，主要市场销售额全线下滑。</span> <span class="src">（CNBC）</span></h3><p class="en">Nike missed earnings and revenue estimates for its second quarter, with sales down in all key markets.</p><div class="meta"><span class="plat">CNBC</span><a href="https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html" target="_blank">原文 →</a></div></article>
+</section>
+<section><h2>国际时政</h2>
+<article><h3><strong>国会推翻否决，爱泼斯坦法案生效</strong>：<span class="sum">美国国会推翻特朗普对爱泼斯坦文件法案的否决，法案成为法律，这是对特朗普罕见的反对。</span> <span class="src">（BBC）</span></h3><p class="en">Congress overrode Trump&#x27;s veto and the Epstein files bill became law, a rare rebuke of the president.</p><div class="meta"><span class="plat">BBC</span><a href="https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&amp;at_campaign=rss" target="_blank">原文 →</a></div></article>
+<article><h3><strong>萨拉·杜特尔特被弹劾罢免</strong>：<span class="sum">菲律宾参议院弹劾法庭裁定副总统萨拉·杜特尔特有罪，将其罢免并禁止参政。</span> <span class="src">（BBC）</span></h3><p class="en">The Philippine Senate impeachment court convicted Vice President Sara Duterte, removing her and banning her from politics.</p><div class="meta"><span class="plat">BBC</span><a href="https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&amp;at_campaign=rss" target="_blank">原文 →</a></div></article>
+<article><h3><strong>印度与欧盟签署自贸协定</strong>：<span class="sum">印度与欧盟签署里程碑式自由贸易协定，最终将涉及数十亿美元规模的商品贸易。</span> <span class="src">（Al Jazeera）</span></h3><p class="en">India and the EU signed a landmark free trade agreement that will eventually cover billions of dollars in goods.</p><div class="meta"><span class="plat">Al Jazeera</span><a href="https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss" target="_blank">原文 →</a></div></article>
+<article><h3><strong>伊朗单日袭击油轮数创战时新高</strong>：<span class="sum">伊朗一天内袭击八艘油轮，为战争开始以来单日最多，其中六艘载有原油。</span> <span class="src">（Al Jazeera）</span></h3><p class="en">Iran struck eight tankers in a single day, the most since the war began, six of them carrying crude oil.</p><div class="meta"><span class="plat">Al Jazeera</span><a href="https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss" target="_blank">原文 →</a></div></article>
+<article><h3><strong>普京：将回应北约遏制政策</strong>：<span class="sum">普京称将回应北约的遏制政策，在受威胁方向部署相应兵力，并称欧洲渲染俄罗斯威胁论。</span> <span class="src">（观察者网）</span></h3><p class="en">Putin said Russia will respond to NATO&#x27;s containment policy by deploying forces in threatened directions.</p><div class="meta"><span class="plat">观察者网</span><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE5GTFVtS1pGd0Q5Q1FlOUhSNE1DcElqWG01RE5nbU5YZmE5WHZDa1FyblhSQXVYb2xiNEwybDFscnhzMkpXb0dwdmI5cnBpVzBFNzhhVkF2Nmdvc1V1RHVaRmppLWlhTGZaR1FFOE5QbGFwaEU?oc=5" target="_blank">原文 →</a></div></article>
+</section>
+<section><h2>社会民生</h2>
+<article><h3><strong>甘肃会宁5.8级地震烈度图发布</strong>：<span class="sum">应急管理部和中国地震局发布甘肃会宁5.8级地震烈度图，灾区正搭建板房安置群众。</span> <span class="src">（应急管理部）</span></h3><p class="en">Authorities released the intensity map of the magnitude 5.8 quake in Huining, Gansu, as temporary housing is set up for residents.</p><div class="meta"><span class="plat">应急管理部</span><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE9CQmYwNDRIYUl4OTUxVFFiSUdaUnI0ZEl4R1o3d3kzS0ZQb2NRazB2UXBqcFM1VWJjdlVXSElGR2NZeWdoemRWRVhVTVhhY2FidmRBcVh3YkhRVlRISFdON3NUVE5nU3Bqc1JVX1gyZW5qVG8?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>0.1元冒充百万赈灾捐款被拘</strong>：<span class="sum">一男子自称向甘肃灾区捐款100万元，实际仅捐0.1元，为博关注编造信息，被警方行政拘留。</span> <span class="src">（新京报）</span></h3><p class="en">A man claimed to have donated 1 million yuan to Gansu quake relief but gave 0.1 yuan; police detained him.</p><div class="meta"><span class="plat">新京报</span><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KZjNEMDZQT0tIUUF6Mmw2Wi1WdDRUYUlHbnp2ODJiVzNpOEw4N19JbUlaWHIzRUQyMHU2VDk4LXpLNUlOUklhbGZFUWZNX0gyWlo4WmtvTVg0MmwyUzFQZjltUmc?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>湖南低温雨雪冰冻应急响应升至二级</strong>：<span class="sum">迎来新一轮暴雪，湖南将低温雨雪冰冻应急响应提升为二级。</span> <span class="src">（上观新闻）</span></h3><p class="en">Hunan raised its low-temperature, rain, snow and ice emergency response to level two as a new snowstorm arrives.</p><div class="meta"><span class="plat">上观新闻</span><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE11VEl5d3dIQ2NLWGRldnhPWmtfa09fRklDbGtBSzRUSTVRSk10ZjlHMDIxZ2s5c3NmR3BKVy03MlJnUm5tZnNpYmROcjFtZ3I2ZFVnZ1hkZ2xOZw?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>中国公民在智利遭抢劫身亡</strong>：<span class="sum">一名中国公民在智利首都遭持枪抢劫身亡，中国使馆已向智方强力部门提出交涉。</span> <span class="src">（观察者网）</span></h3><p class="en">A Chinese citizen was shot dead in a robbery in Chile&#x27;s capital, and the Chinese embassy lodged representations with Chilean authorities.</p><div class="meta"><span class="plat">观察者网</span><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE5LVE1FaEpGWGRDQlY2QW1oWTVubjJfeUJQY1VwVWRmQ25HdjB5b2k1WmxXeDFLWlFSNzZJUk9JQmY5UVNOZW8zcmxDdmRKdVA0Y3lWem92SnoxSUJjZGU2UTg2a3VYZ21GQ04wWVR4bWp6YUE?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>青年失业率连续三月下降</strong>：<span class="sum">国家统计局：11月全国城镇不含在校生的16至24岁劳动力失业率为16.7%，连续三个月下降。</span> <span class="src">（ThePaper.cn）</span></h3><p class="en">China&#x27;s November jobless rate for urban 16-to-24-year-olds excluding students was 16.7%, down for a third straight month.</p><div class="meta"><span class="plat">ThePaper.cn</span><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ERXU4dENqTnlEOWN3M3pMZU93TWZickVUY2NjQXNoZUlpX1JVc3hMN3R4UDBRN1VZR3FIU2xFS1A5TVB2WkdxVWJTcGpBOUMybVlIdGxYVzFpdnBfd1Z1MA?oc=5" target="_blank">原文 →</a></div></article>
+</section>
+<section><h2>文娱体育</h2>
+<article><h3><strong>《复仇者联盟5》内地票房破4亿</strong>：<span class="sum">电影《复仇者联盟5》内地总票房已突破4亿元。</span> <span class="src">（新浪财经）</span></h3><p class="en">Avengers 5 has passed 400 million yuan at the box office in mainland China.</p><div class="meta"><span class="plat">新浪财经</span><a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE13a0RDOEdYaXZONC1ZbVlfV3V6MnpRcUxZYXNyaUpSNC1QOUpiSWxjd1hqSU9iVkNSeXREd0xhakFOeTlmY0gyUGFrYWk3eHc?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>演员荣梓杉涉嫌强奸被刑拘</strong>：<span class="sum">演员荣梓杉与周某某涉嫌强奸被刑拘，多方已删除其相关内容。</span> <span class="src">（中国网新闻中心）</span></h3><p class="en">Actor Rong Zishan and another person were detained on suspicion of rape, and his related content has been removed.</p><div class="meta"><span class="plat">中国网新闻中心</span><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFBKZGFMeVZjb3VOT2NGQXdpcFltcDhzVFVOdlFlaU9iRi1XVk5YVEFMSm42UzE5dEhmRWZQZXEydlEzcFJldHl5RGh4RTBGM3VaSEY3d0Y1bmRJMTkzOGd1WDBCZ0JWRUZKcWRF?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>Netflix获两届世界杯转播权</strong>：<span class="sum">国际足联确认，Netflix买下2030和2034年男足世界杯在美国的转播权。</span> <span class="src">（CNBC）</span></h3><p class="en">FIFA confirmed Netflix has bought the US media rights to the 2030 and 2034 men&#x27;s World Cups.</p><div class="meta"><span class="plat">CNBC</span><a href="https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html" target="_blank">原文 →</a></div></article>
+<article><h3><strong>半岛电视台短片入围奥斯卡短名单</strong>：<span class="sum">半岛电视台关于五岁巴勒斯坦女孩欣德·拉贾卜遇害的短片入围奥斯卡短名单。</span> <span class="src">（Al Jazeera）</span></h3><p class="en">An Al Jazeera short film on the killing of five-year-old Palestinian girl Hind Rajab made the Oscars shortlist.</p><div class="meta"><span class="plat">Al Jazeera</span><a href="https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss" target="_blank">原文 →</a></div></article>
+</section>
+</main>
+<footer>数据来源：Google 新闻 / Hacker News / BBC / Guardian / Al Jazeera / CNBC，每日 07:30 生成</footer>
+<style>
+#tts-bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;
+ background:var(--card);border:1px solid var(--border);border-radius:14px;
+ padding:10px 14px;box-shadow:0 4px 20px rgba(0,0,0,.15);font-size:15px}
+#tts-row1{display:flex;align-items:center;gap:6px}
+#tts-bar button.tbtn{flex:0 0 auto;width:42px;height:42px;border-radius:50%;border:none;
+ background:var(--accent);color:#fff;font-size:17px;cursor:pointer}
+#tts-bar button.tbtn.ghost{background:#888}
+#tts-count{font-size:12px;color:var(--muted,#888);white-space:nowrap}
+#tts-bar select{font-size:12px;padding:6px 2px;border-radius:8px;border:1px solid var(--border,#e5e5e5);
+ background:var(--bg,#fff);color:inherit;margin-left:auto;max-width:64px}
+#tts-pbar{height:8px;border-radius:4px;background:var(--track,#eee);margin:10px 0 6px;cursor:pointer}
+#tts-pfill{height:100%;width:0%;border-radius:4px;background:var(--accent)}
+#tts-cur{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--muted,#666)}
+.reading{outline:3px solid var(--accent);outline-offset:2px;border-radius:8px}
+
+</style>
+
+<div id="tts-bar" style="display:none">
+ <div id="tts-row1">
+  <button class="tbtn" id="tts-prev" title="上一条">⏮</button>
+  <button class="tbtn" id="tts-play" title="播放/暂停">▶</button>
+  <button class="tbtn" id="tts-next" title="下一条">⏭</button>
+  <button class="tbtn ghost" id="tts-stop" title="停止">■</button>
+  <span id="tts-count">0 / 0</span>
+  <select id="tts-speed" title="语速">
+   <option value="0.8">0.8x</option><option value="1" selected>1x</option>
+   <option value="1.25">1.25x</option><option value="1.5">1.5x</option>
+  </select>
+  <select id="tts-mode" title="语言"><option value="zh">中文</option><option value="both">中英</option></select>
+ </div>
+ <div id="tts-pbar"><div id="tts-pfill"></div></div>
+ <div id="tts-cur">准备播放…</div>
+</div>
+<button id="tts-open" style="position:fixed;right:16px;bottom:16px;z-index:9999;width:56px;height:56px;border-radius:50%;border:none;background:#e5484d;color:#fff;font-size:24px;box-shadow:0 4px 16px rgba(0,0,0,.25);cursor:pointer" title="朗读">🔊</button>
+
+
+<script>(function(){
+var bar=document.getElementById('tts-bar'),openBtn=document.getElementById('tts-open'),
+    playBtn=document.getElementById('tts-play'),modeSel=document.getElementById('tts-mode'),
+    speedSel=document.getElementById('tts-speed'),curEl=document.getElementById('tts-cur'),
+    countEl=document.getElementById('tts-count'),pfill=document.getElementById('tts-pfill'),
+    pbar=document.getElementById('tts-pbar');
+var synth=window.speechSynthesis,idx=0,playing=false,zhVoice=null,gen=0;
+// 播放序列：按文档顺序，每个 section 先读组标题(h2)再读其 articles
+var units=[];
+var secs=document.querySelectorAll('section');
+if(secs.length>0){
+document.querySelectorAll('section').forEach(function(sec){
+  var h=sec.querySelector('h2');
+  if(h){
+    var ht=h.textContent.trim().replace(/([A-Za-z])(\d)/,'$1，$2');
+    units.push({el:h,kind:'h',zh:ht,en:''});
+  }
+  sec.querySelectorAll('article').forEach(function(a){
+    var t=texts(a);units.push({el:a,kind:'a',zh:t.zh,en:t.en});
+  });
+});
+}else{
+units=[...document.querySelectorAll('article')].map(function(a){var t=texts(a);return {el:a,kind:'a',zh:t.zh,en:t.en};});
+}
+var totalArts=units.filter(u=>u.kind==='a').length;
+function pickVoice(){
+  var vs=synth.getVoices().filter(v=>v.lang&&v.lang.toLowerCase().indexOf('zh')===0);
+  zhVoice=vs.find(v=>v.lang.toLowerCase().indexOf('cn')>0)||vs[0]||null;
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;}
+function texts(a){
+  var zh=(a.querySelector('h3')||{}).textContent||'';
+  var en=(a.querySelector('p.en')||{}).textContent||'';
+  return {zh:zh.trim(),en:en.trim()};
+}
+function utter(t,lang,voice,done){
+  var u=new SpeechSynthesisUtterance(t);u.lang=lang;u.rate=parseFloat(speedSel.value)||1;
+  if(voice)u.voice=voice;
+  u.onend=done;u.onerror=done;synth.speak(u);
+}
+function mark(i){
+  document.querySelectorAll('.reading').forEach(e=>e.classList.remove('reading'));
+  var u=units[i];if(!u)return;
+  u.el.classList.add('reading');
+  u.el.scrollIntoView({behavior:'smooth',block:'center'});
+  curEl.textContent=u.zh||u.en;
+  var artsDone=units.slice(0,i+1).filter(x=>x.kind==='a').length;
+  countEl.textContent=artsDone+' / '+totalArts;
+  pfill.style.width=((i+1)/units.length*100).toFixed(1)+'%';
+}
+function speakSeq(seq,k,g,done){
+  if(g!==gen||!playing)return;
+  if(k>=seq.length){done();return;}
+  var s=seq[k];
+  utter(s.t,s.lang,s.v,function(){speakSeq(seq,k+1,g,done);});
+}
+function speakAt(i,g){
+  if(g!==gen||!playing)return;
+  if(i>=units.length){finish();return;}
+  idx=i;mark(i);
+  var u=units[i];
+  var seq=(modeSel.value==='both'&&u.en&&u.en!==u.zh)
+    ?[{t:u.zh,lang:'zh-CN',v:zhVoice},{t:u.en,lang:'en-US',v:null}]
+    :[{t:u.zh||u.en,lang:'zh-CN',v:zhVoice}];
+  speakSeq(seq,0,g,function(){speakAt(i+1,g);});
+}
+function go(i){
+  gen++;
+  if(synth)synth.cancel();
+  idx=Math.max(0,Math.min(units.length-1,i));
+  if(playing){speakAt(idx,gen);}
+  else{mark(idx);}
+}
+function finish(){
+  playing=false;playBtn.textContent='▶';curEl.textContent='播放结束';
+}
+function fullStop(){
+  gen++;playing=false;idx=0;
+  if(synth)synth.cancel();
+  playBtn.textContent='▶';
+  document.querySelectorAll('.reading').forEach(e=>e.classList.remove('reading'));
+  curEl.textContent='准备播放…';countEl.textContent='0 / '+totalArts;pfill.style.width='0%';
+}
+playBtn.onclick=function(){
+  if(!synth){curEl.textContent='浏览器不支持朗读';return;}
+  if(playing){playing=false;gen++;synth.pause();playBtn.textContent='▶';}
+  else{
+    playing=true;playBtn.textContent='⏸';
+    if(synth.paused&&synth.pending!==false){synth.resume();}
+    else{gen++;speakAt(idx>=units.length?0:idx,gen);}
+  }
+};
+document.getElementById('tts-prev').onclick=function(){go(idx-1);};
+document.getElementById('tts-next').onclick=function(){go(idx+1);};
+document.getElementById('tts-stop').onclick=fullStop;
+pbar.onclick=function(e){
+  var r=pbar.getBoundingClientRect();
+  var ratio=Math.max(0,Math.min(1,(e.clientX-r.left)/r.width));
+  go(Math.floor(ratio*units.length));
+};
+openBtn.onclick=function(){
+  var show=bar.style.display==='none';
+  bar.style.display=show?'block':'none';openBtn.style.display=show?'none':'block';
+  if(!show)fullStop();
+};
+countEl.textContent='0 / '+totalArts;
+})();</script>
+
+</body>
+</html>
