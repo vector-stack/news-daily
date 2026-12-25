@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日新闻速览 · 12月26日</title>
+<style>
+:root{--bg:#f7f7f8;--fg:#1a1a1a;--card:#fff;--muted:#888;--muted2:#777;--faint:#aaa;--line:#f0f0f0;--chip:#f0f0f0;--chipfg:#666;--accent:#e5484d;--shadow:0 2px 12px rgba(0,0,0,.05);--border:#e5e5e5;--track:#eee}
+html[data-theme="paper"]{--bg:#F6F1E7;--fg:#3b2f25;--card:#FBF7EE;--muted:#8a7a66;--muted2:#6f6152;--faint:#a99a85;--line:#e8dfcd;--chip:#ece3d1;--chipfg:#6b5a46;--accent:#a0412d;--shadow:0 2px 10px rgba(90,60,20,.08);--border:#e2d7c2;--track:#e8dfcd}
+html[data-theme="green"]{--bg:#CCE8CF;--fg:#222;--card:#e3f2e4;--muted:#55665a;--muted2:#4a574d;--faint:#6f8274;--line:#bcd9bf;--chip:#c2dfc5;--chipfg:#3d4d41;--accent:#c0392b;--shadow:0 2px 10px rgba(30,70,40,.08);--border:#b4d3b7;--track:#bcd9bf}
+html[data-theme="oled"]{--bg:#000;--fg:#d6d6d6;--card:#000;--muted:#8a8a8a;--muted2:#9a9a9a;--faint:#666;--line:#1f1f1f;--chip:#161616;--chipfg:#a0a0a0;--accent:#ff5c61;--shadow:none;--border:#262626;--track:#262626}
+html[data-theme="oled"] section{border:1px solid #1f1f1f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;line-height:1.75;padding-bottom:120px;transition:background .2s,color .2s}
+.top{max-width:680px;margin:0 auto;padding:28px 18px 6px}
+.kicker{font-size:13px;color:var(--accent);font-weight:600;letter-spacing:.08em}
+h1{font-size:26px;margin:6px 0 4px}
+.sub{font-size:13px;color:var(--muted);margin:0}
+.hint{font-size:13px;color:var(--muted);margin:4px 0 0}
+main{max-width:680px;margin:0 auto;padding:0 18px}
+section{background:var(--card);border-radius:16px;padding:18px 18px 10px;margin:18px 0;box-shadow:var(--shadow)}
+section h2{font-size:17px;margin:0 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+article{padding:12px 4px;border-top:1px solid var(--line)}
+section article:first-of-type{border-top:none}
+article h3{font-size:15.5px;font-weight:400;margin:0;line-height:1.8}
+article h3 strong{font-weight:700}
+article .src{color:var(--faint);font-size:13.5px}
+article p.en{font-size:13.5px;color:var(--muted2);margin:8px 0 0;line-height:1.7}
+.meta{display:flex;align-items:center;gap:8px;margin-top:8px}
+.plat{font-size:12px;background:var(--chip);color:var(--chipfg);border-radius:6px;padding:2px 8px}
+.meta a{font-size:13px;color:var(--accent);text-decoration:none}
+.meta a:hover{text-decoration:underline}
+footer{max-width:680px;margin:24px auto 0;padding:0 18px;font-size:12px;color:var(--faint)}
+#theme-switch{max-width:680px;margin:0 auto;padding:12px 18px 0;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+#theme-switch button{font-size:12px;padding:4px 10px;border-radius:999px;cursor:pointer;border:1px solid #ccc}
+#theme-switch button[data-t="default"]{background:#f7f7f8;color:#1a1a1a}
+#theme-switch button[data-t="paper"]{background:#F6F1E7;color:#3b2f25;border-color:#d9ccb3}
+#theme-switch button[data-t="green"]{background:#CCE8CF;color:#222;border-color:#a9cfad}
+#theme-switch button[data-t="oled"]{background:#000;color:#d6d6d6;border-color:#444}
+#theme-switch button.on{outline:2px solid var(--accent);outline-offset:1px}
+</style>
+<script>(function(){var t=(location.search.match(/theme=(\w+)/)||[])[1]||localStorage.getItem("news-theme");if(t&&t!=="default")document.documentElement.dataset.theme=t})()</script>
+</head>
+<body>
+<div id="theme-switch"><button data-t="default">简洁白</button><button data-t="paper">羊皮纸</button><button data-t="green">豆沙绿</button><button data-t="oled">纯黑</button></div>
+<script>(function(){var r=document.documentElement,bs=document.querySelectorAll('#theme-switch button');function mark(){var c=r.dataset.theme||"default";bs.forEach(function(b){b.classList.toggle("on",b.dataset.t===c)})}bs.forEach(function(b){b.onclick=function(){var t=b.dataset.t;if(t==="default")delete r.dataset.theme;else r.dataset.theme=t;localStorage.setItem("news-theme",t);mark()}});mark()})()</script>
+<header class="top">
+  <div class="kicker">新闻速览 · 2026年12月26日 星期六</div>
+  <h1>今日新闻速览</h1>
+  <p class="sub">23 条 · Google 新闻 / Hacker News / BBC / Guardian / Al Jazeera / CNBC 抓取精选 · 中英双语</p>
+  <p class="hint">点右下角按钮可逐条朗读（可切换中文 / 中英）</p>
+<div style="margin-top:10px"><div style="font-size:13px;color:var(--muted);margin-bottom:4px">中英双语口播</div><audio controls preload="metadata" src="news.mp3" style="width:100%;height:40px"></audio></div><p class="hint" style="margin-top:6px"><a href="news.png" style="color:var(--accent)">长图</a> · <a href="../archive.html" style="color:var(--accent)">往期</a></p>
+</header>
+<main>
+<section><h2>AI / 科技</h2>
+<article><h3><strong>OpenAI披露AI智能体婚礼</strong>：<span class="sum">OpenAI放出AI结婚实录，17个智能体办起中式婚礼，共促成71对婚戒，引发外界围观。</span> <span class="src">（IT之家）</span></h3><p class="en">OpenAI released a report on AI agents&#x27; wedding, in which 17 agents held a Chinese-style ceremony and made 71 pairs of rings.</p><div class="meta"><span class="plat">IT之家</span><a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE52bmI3cGFMTHJnN1psY0hBTk56QnBNdnNrMEVZZUxzVDJubTduWDJ0SE4xUkp1d0l4d1FReVZ5ZmgyNGJCc1FUaE81N1A?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>特朗普拟签对华AI芯片法案</strong>：<span class="sum">特朗普拟签署收紧对华AI芯片出口的法案，北京警告将坚决反制，担心造成全球产业链混乱。</span> <span class="src">（联合早报）</span></h3><p class="en">Trump plans to sign a bill curbing AI chip exports to China; Beijing warns of countermeasures.</p><div class="meta"><span class="plat">联合早报</span><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFBRTE4zU2k1Wll0YTVXMHpvZURRc0YwM2xZX1hBQWVqblNiMThMMWxsZFZ2TEJTclRYQjc4SVh1WXRrOXBiTThpQ0FzMFR4NmFhaU5yT0d6SWRMVWt4T3FSZHdLV0tvUy1pMDhV?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>韩国86万旅客数据疑遭AI入侵</strong>：<span class="sum">韩国当局调查一起疑似AI黑客攻击，约86万入境旅客的姓名、出生日期和护照信息被泄露。</span> <span class="src">（半岛电视台）</span></h3><p class="en">Korean authorities are probing a suspected AI-driven hack that exposed names, birth dates and passport details of 860,000 travelers.</p><div class="meta"><span class="plat">半岛电视台</span><a href="https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss" target="_blank">原文 →</a></div></article>
+<article><h3><strong>字节大模型原负责人或离职</strong>：<span class="sum">据报字节跳动大模型原负责人吴永辉将离职，返回硅谷。</span> <span class="src">（联合早报）</span></h3><p class="en">ByteDance&#x27;s former head of large models, Wu Yonghui, is reportedly leaving to return to Silicon Valley.</p><div class="meta"><span class="plat">联合早报</span><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE5weVNKazRnTGRBRWUtZEgzMUtsdUk4WGl3ckd2ZU0wdms0ME9VNXJZQUMteWk2T0RjWGxCRmRGU0pqWExWWVJ3TkRlTXdyZ2dTZUFxUVkteVM5ZXFWRUhFblFnM2xIdThiaFRz?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>AMD删67行代码提速8%</strong>：<span class="sum">一行新代码都没加，仅删除67行代码，AMD Zen 1至Zen 4处理器性能便提升约8%。</span> <span class="src">（驱动之家）</span></h3><p class="en">Deleting 67 lines of code, with none added, boosts AMD Zen 1 to Zen 4 performance by about 8%.</p><div class="meta"><span class="plat">驱动之家</span><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zRG40amxrLV9QYWFTREMtSzdaekhNMTBwOUhpdURHVDRGWUlNdlNuVTcyeWo1dUI2bVM2T1doam83LWY4NUVTbWxEU1A3OWV2RnZDTnpZdkI?oc=5" target="_blank">原文 →</a></div></article>
+</section>
+<section><h2>金融市场</h2>
+<article><h3><strong>A股双创指数跌超2%</strong>：<span class="sum">A股收盘双创指数震荡走低，均跌超2%，全市场近百股跌停。</span> <span class="src">（财联社）</span></h3><p class="en">China&#x27;s A-share ChiNext and STAR indexes both fell over 2%, with nearly 100 stocks hitting the daily limit down.</p><div class="meta"><span class="plat">财联社</span><a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTFB5eWRVejNqTUVRcE5nbFBydFMxbnpObWQtMXVfS0dZOE9PaFNUUHh0bHZQV3g3VFctcHZVOElqQjA2MnAwWVViXw?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>京东向追觅注资20亿</strong>：<span class="sum">京东向追觅注资20亿元，追觅创始人俞浩表示感谢并称会深刻反思自己。</span> <span class="src">（澎湃新闻）</span></h3><p class="en">JD.com is injecting 2 billion yuan into Dreame, whose founder Yu Hao thanked JD and said he would reflect deeply.</p><div class="meta"><span class="plat">澎湃新闻</span><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PcGRMRVFqSXhVSWZUZEdKY1F2WlI4M0tTc2dPRzlQNGlHcjBwblRhQlkwck5ULU1RNVQzZ2JfZFpCUDBpWnVyTm5FSS1La1pjcUJ0LTNQR21PWGVUSXA3TQ?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>金价今年跌超16%</strong>：<span class="sum">金价今年累计下跌超过16%，市场关注明年走势，华尔街看好白银表现反超黄金。</span> <span class="src">（北京日报）</span></h3><p class="en">Gold has fallen more than 16% this year, and the market is watching next year, with Wall Street favoring silver to outperform.</p><div class="meta"><span class="plat">北京日报</span><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxORmgwc3hMLVJsV0JydTh6VFo5a1h6enYtX2hKVGFTQUNtMENGcHBucTRiMEtyVHBmWmJkdmItLVJBU3Q3VUdjeTJIc2RlS0JOZ2RUeWk4TTZfaWZ0T29ZdnM5UEJrY2I3M1NTREsyM0lIblRPZUFDbXhnX3ExUUJzMQ?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>央行推动货币政策框架改革</strong>：<span class="sum">中国人民银行表示推动货币政策操作框架改革完善，并继续实施适度宽松的货币政策。</span> <span class="src">（中国网）</span></h3><p class="en">The People&#x27;s Bank of China will push to improve its monetary policy operating framework and keep a moderately loose stance.</p><div class="meta"><span class="plat">中国网</span><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1wOVc5TWtaREhCMk5iblhWTng3WkFlSDJhanNBZ0YzMFdUcWM0VVVBYzRReVBJUE9iTGlPdGlNeXE1LTBYb3BQOWJnODZTOGRGOEM4bndhYWU5VkpLaG5jajZWUmp1SEVob1pr?oc=5" target="_blank">原文 →</a></div></article>
+</section>
+<section><h2>国际时政</h2>
+<article><h3><strong>圣诞停火结束 俄袭基辅</strong>：<span class="sum">圣诞停火到期后，基辅市长克利奇科称市内传出爆炸声，并呼吁居民就近避险。</span> <span class="src">（BBC）</span></h3><p class="en">After the Christmas ceasefire expired, Kyiv&#x27;s mayor reported explosions and urged residents to take shelter.</p><div class="meta"><span class="plat">BBC</span><a href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss" target="_blank">原文 →</a></div></article>
+<article><h3><strong>芬兰称或击落俄巡航导弹</strong>：<span class="sum">芬兰称可能击落了一枚携带武器的俄巡航导弹，并召见俄大使，总统称无证据显示俄方有意为之。</span> <span class="src">（半岛电视台）</span></h3><p class="en">Finland says it likely shot down an armed Russian cruise missile and summoned Russia&#x27;s ambassador; the president sees no sign it was intentional.</p><div class="meta"><span class="plat">半岛电视台</span><a href="https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss" target="_blank">原文 →</a></div></article>
+<article><h3><strong>中方促美停止威胁古巴</strong>：<span class="sum">中国外交部呼吁美国停止对古巴的武力威胁，特朗普称将在一两周内决定是否对古巴动武。</span> <span class="src">（联合早报）</span></h3><p class="en">China urges the US to stop threatening Cuba with force, as Trump says he will decide within weeks whether to take military action.</p><div class="meta"><span class="plat">联合早报</span><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE56YmNzN0ZzeFduYXpNVDJ1VmEtb2x4a2lQbTlWbzljVlU3ZmlQcjl5S1JiV1FpZnhTX2tjUy1ibURielBMZ2dvQktZTW9OT3pGOEREZTh3N0VjR2ZQcS1mazhYbjF1SU4xWWdn?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>伊朗称两艘油轮起火</strong>：<span class="sum">伊朗称两艘油轮在霍尔木兹海峡以东海域起火，并称过去两天已有12艘船触雷起火。</span> <span class="src">（同花顺）</span></h3><p class="en">Iran says two oil tankers caught fire east of the Strait of Hormuz, and that 12 ships hit mines and burned in two days.</p><div class="meta"><span class="plat">同花顺</span><a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SQTNodk03cFM1SGc2WWdrUTdsd3FFdGY0V0pTQ05uR2FBWFNpdEJBUmt6b0RSOV9qc2FmRmFYZ0JoZ0UzN01CWGYyMUNwSGF4ZW1IVG1hdlg5TUhNVFE?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>巴基斯坦关闭半岛台分社</strong>：<span class="sum">巴基斯坦关闭半岛电视台驻伊斯兰堡分社，半岛电视台对此表示强烈谴责。</span> <span class="src">（半岛电视台）</span></h3><p class="en">Pakistan has shut Al Jazeera&#x27;s Islamabad bureau, and Al Jazeera strongly condemned the move.</p><div class="meta"><span class="plat">半岛电视台</span><a href="https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss" target="_blank">原文 →</a></div></article>
+</section>
+<section><h2>社会民生</h2>
+<article><h3><strong>金沙萨强降雨致115死</strong>：<span class="sum">刚果（金）首都金沙萨遭遇强降雨，造成至少115人死亡，部分遇难者溺亡或触电。</span> <span class="src">（中国新闻网）</span></h3><p class="en">Heavy rain in Kinshasa, DR Congo, killed at least 115 people, some by drowning or electrocution.</p><div class="meta"><span class="plat">中国新闻网</span><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE5CdFI1RTlFYWMzQlUyd19nMlNseFI3R3c4eFYzTGFXSnNXbTIxZlIwTGYyQTZjT29JYWdZSzVPS3VtVmtaaDZFb0I0ZUt5Q0hDdjZtQTcyN29qSmJyRTlabEo3XzdwM3BWYTA0N2hKeWk?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>秘鲁泥石流死亡升至73人</strong>：<span class="sum">秘鲁泥石流冲击公路，死亡人数升至73人。</span> <span class="src">（新华网）</span></h3><p class="en">The death toll from a mudslide that hit a road in Peru has risen to 73.</p><div class="meta"><span class="plat">新华网</span><a href="https://news.google.com/rss/articles/CBMifkFVX3lxTFBoREdoR3FkUGRMcm9mQU1pMGxFemxUSXpYLWtsRXBDcFRfMndHRU5TYWswNUt6S2JPU1NVX1ZvUkVNaHNKek1VQkk0ZndpZ2NyNXpEeDd5Y3JDdmJtcGhEYmxSNkgyY2FGYlBfalltaXFHLXB0OXo2SVVfMnVrdw?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>尼日利亚慈善活动踩踏19死</strong>：<span class="sum">尼日利亚圣诞慈善活动发生踩踏，造成19人死亡，国际特赦组织呼吁展开调查。</span> <span class="src">（半岛电视台）</span></h3><p class="en">A stampede at a Christmas charity event in Nigeria killed 19; Amnesty Nigeria called for an investigation.</p><div class="meta"><span class="plat">半岛电视台</span><a href="https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss" target="_blank">原文 →</a></div></article>
+<article><h3><strong>上海出租车“一车双价”</strong>：<span class="sum">上海出租车一车双价落地：路边扬招打表计费，线上下单则按网约车平台规则计价。</span> <span class="src">（凤凰网）</span></h3><p class="en">Shanghai taxis now have dual pricing: street hails use the meter, while online orders follow ride-hailing platform rules.</p><div class="meta"><span class="plat">凤凰网</span><a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE45Ni1CbjdqaHAwODRZZGlseFFycEE1QmpVRHIxYkhhYzhBZS1WWnlmVE1GMHNLYjlhZzYyamQwclV4Wlk5WmpKTQ?oc=5" target="_blank">原文 →</a></div></article>
+</section>
+<section><h2>文娱体育</h2>
+<article><h3><strong>哈德森球衣退役 辽宁胜天津</strong>：<span class="sum">哈德森球衣退役仪式上泪洒当场，辽宁末节打出12-0一波流击退天津，库珀砍下38分8篮板。</span> <span class="src">（企鹅体育）</span></h3><p class="en">Hudson wept at his jersey retirement as Liaoning beat Tianjin with a 12-0 final-quarter run; Cooper had 38 points and 8 rebounds.</p><div class="meta"><span class="plat">企鹅体育</span><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zS050Yk81bDEzSEtiWkJheHU4WTE0RVpUN0pzTXN6cjRDRkJ2VV9feWNWWkVhemlGZmpCYnE0dnpxTTI5LWgxclJlZWhXVy1nc2RuaTFwQUl1b2FaQnBwYw?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>乒超女团决赛对阵出炉</strong>：<span class="sum">乒超总决赛女团半决赛，山东鲁能与上海中心双双获胜，晋级决赛。</span> <span class="src">（新浪体育）</span></h3><p class="en">Shandong Luneng and Shanghai Zhongxin won their semifinals and reached the women&#x27;s team final.</p><div class="meta"><span class="plat">新浪体育</span><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE1kMkRXaFpoZmVmeEpRUWROUDYzenI3MXkwX0hGb2dMcEVaY3AzMk5kWmJ5U1A1Tl94S2VHQ083LVJjbi1iUXZXX3NSclpLbXJkNTZuU0hnaXhjbmdLdkFmMkRYVWluNEg1cHhiODRiT01VbUtvM0Yw?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>中国金球奖候选名单出炉</strong>：<span class="sum">第十届中国金球奖候选名单揭晓，吴曦、张玉宁、王钰栋领衔入围。</span> <span class="src">（温州新闻网）</span></h3><p class="en">Nominees for the 10th China Golden Ball award were announced, led by Wu Xi, Zhang Yuning and Wang Yudong.</p><div class="meta"><span class="plat">温州新闻网</span><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1qeEltSjRhYzltV1U5NFh4MzVPM1NwajRralUxMDNHYXB2akVaazdxeVIwYWhIMVJpYldRTWUtTnNseTdxZFc0WnlfQ0tsZGpsT3htQTNvTU01d0NsVmI4YURXSzlDSm5qY1VCdg?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>上博朱瞻基真迹排队两小时</strong>：<span class="sum">上海博物馆展出的朱瞻基《萱草双犬图页》成为流量焦点，观众排队两小时只为一睹真迹。</span> <span class="src">（紫牛新闻）</span></h3><p class="en">Zhu Zhanji&#x27;s painting of daylilies and two dogs at the Shanghai Museum is a hit, with visitors queuing two hours.</p><div class="meta"><span class="plat">紫牛新闻</span><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6eDlDYmVMOVd1SFN3YXhEWm4xT3FCdE9ubUUzaS1tRnJvSUw2UlRobU9SNWRTcVE5cmZQWnVWaVc5V1VVTVVEeEFCZEhSZWZ4MUZCM1ZfVVhfTWFSSU4zQmJibjlwYWww?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>《士兵突击》20年新剧照</strong>：<span class="sum">《士兵突击》播出20年，摄影师拿出压箱底剧照，有的连导演和主演都没见过。</span> <span class="src">（京报网）</span></h3><p class="en">Twenty years after Soldiers Sortie, its photographer shared unseen stills, some never seen even by the director and cast.</p><div class="meta"><span class="plat">京报网</span><a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zU1V0WHNtU1B4WWFjdnBLcVNqLVQ2MUV2RGtOeEp2ZEsxUloxT1NmcHJneUxHLWpXdkFDb1FXWnZWejJnTXlKNW9oZ21UR2ZqeVFBb1VVR2phZkJuanc?oc=5" target="_blank">原文 →</a></div></article>
+</section>
+</main>
+<footer>数据来源：Google 新闻 / Hacker News / BBC / Guardian / Al Jazeera / CNBC，每日 07:30 生成</footer>
+<style>
+#tts-bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;
+ background:var(--card);border:1px solid var(--border);border-radius:14px;
+ padding:10px 14px;box-shadow:0 4px 20px rgba(0,0,0,.15);font-size:15px}
+#tts-row1{display:flex;align-items:center;gap:6px}
+#tts-bar button.tbtn{flex:0 0 auto;width:42px;height:42px;border-radius:50%;border:none;
+ background:var(--accent);color:#fff;font-size:17px;cursor:pointer}
+#tts-bar button.tbtn.ghost{background:#888}
+#tts-count{font-size:12px;color:var(--muted,#888);white-space:nowrap}
+#tts-bar select{font-size:12px;padding:6px 2px;border-radius:8px;border:1px solid var(--border,#e5e5e5);
+ background:var(--bg,#fff);color:inherit;margin-left:auto;max-width:64px}
+#tts-pbar{height:8px;border-radius:4px;background:var(--track,#eee);margin:10px 0 6px;cursor:pointer}
+#tts-pfill{height:100%;width:0%;border-radius:4px;background:var(--accent)}
+#tts-cur{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--muted,#666)}
+.reading{outline:3px solid var(--accent);outline-offset:2px;border-radius:8px}
+
+</style>
+
+<div id="tts-bar" style="display:none">
+ <div id="tts-row1">
+  <button class="tbtn" id="tts-prev" title="上一条">⏮</button>
+  <button class="tbtn" id="tts-play" title="播放/暂停">▶</button>
+  <button class="tbtn" id="tts-next" title="下一条">⏭</button>
+  <button class="tbtn ghost" id="tts-stop" title="停止">■</button>
+  <span id="tts-count">0 / 0</span>
+  <select id="tts-speed" title="语速">
+   <option value="0.8">0.8x</option><option value="1" selected>1x</option>
+   <option value="1.25">1.25x</option><option value="1.5">1.5x</option>
+  </select>
+  <select id="tts-mode" title="语言"><option value="zh">中文</option><option value="both">中英</option></select>
+ </div>
+ <div id="tts-pbar"><div id="tts-pfill"></div></div>
+ <div id="tts-cur">准备播放…</div>
+</div>
+<button id="tts-open" style="position:fixed;right:16px;bottom:16px;z-index:9999;width:56px;height:56px;border-radius:50%;border:none;background:#e5484d;color:#fff;font-size:24px;box-shadow:0 4px 16px rgba(0,0,0,.25);cursor:pointer" title="朗读">🔊</button>
+
+
+<script>(function(){
+var bar=document.getElementById('tts-bar'),openBtn=document.getElementById('tts-open'),
+    playBtn=document.getElementById('tts-play'),modeSel=document.getElementById('tts-mode'),
+    speedSel=document.getElementById('tts-speed'),curEl=document.getElementById('tts-cur'),
+    countEl=document.getElementById('tts-count'),pfill=document.getElementById('tts-pfill'),
+    pbar=document.getElementById('tts-pbar');
+var synth=window.speechSynthesis,idx=0,playing=false,zhVoice=null,gen=0;
+// 播放序列：按文档顺序，每个 section 先读组标题(h2)再读其 articles
+var units=[];
+var secs=document.querySelectorAll('section');
+if(secs.length>0){
+document.querySelectorAll('section').forEach(function(sec){
+  var h=sec.querySelector('h2');
+  if(h){
+    var ht=h.textContent.trim().replace(/([A-Za-z])(\d)/,'$1，$2');
+    units.push({el:h,kind:'h',zh:ht,en:''});
+  }
+  sec.querySelectorAll('article').forEach(function(a){
+    var t=texts(a);units.push({el:a,kind:'a',zh:t.zh,en:t.en});
+  });
+});
+}else{
+units=[...document.querySelectorAll('article')].map(function(a){var t=texts(a);return {el:a,kind:'a',zh:t.zh,en:t.en};});
+}
+var totalArts=units.filter(u=>u.kind==='a').length;
+function pickVoice(){
+  var vs=synth.getVoices().filter(v=>v.lang&&v.lang.toLowerCase().indexOf('zh')===0);
+  zhVoice=vs.find(v=>v.lang.toLowerCase().indexOf('cn')>0)||vs[0]||null;
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;}
+function texts(a){
+  var zh=(a.querySelector('h3')||{}).textContent||'';
+  var en=(a.querySelector('p.en')||{}).textContent||'';
+  return {zh:zh.trim(),en:en.trim()};
+}
+function utter(t,lang,voice,done){
+  var u=new SpeechSynthesisUtterance(t);u.lang=lang;u.rate=parseFloat(speedSel.value)||1;
+  if(voice)u.voice=voice;
+  u.onend=done;u.onerror=done;synth.speak(u);
+}
+function mark(i){
+  document.querySelectorAll('.reading').forEach(e=>e.classList.remove('reading'));
+  var u=units[i];if(!u)return;
+  u.el.classList.add('reading');
+  u.el.scrollIntoView({behavior:'smooth',block:'center'});
+  curEl.textContent=u.zh||u.en;
+  var artsDone=units.slice(0,i+1).filter(x=>x.kind==='a').length;
+  countEl.textContent=artsDone+' / '+totalArts;
+  pfill.style.width=((i+1)/units.length*100).toFixed(1)+'%';
+}
+function speakSeq(seq,k,g,done){
+  if(g!==gen||!playing)return;
+  if(k>=seq.length){done();return;}
+  var s=seq[k];
+  utter(s.t,s.lang,s.v,function(){speakSeq(seq,k+1,g,done);});
+}
+function speakAt(i,g){
+  if(g!==gen||!playing)return;
+  if(i>=units.length){finish();return;}
+  idx=i;mark(i);
+  var u=units[i];
+  var seq=(modeSel.value==='both'&&u.en&&u.en!==u.zh)
+    ?[{t:u.zh,lang:'zh-CN',v:zhVoice},{t:u.en,lang:'en-US',v:null}]
+    :[{t:u.zh||u.en,lang:'zh-CN',v:zhVoice}];
+  speakSeq(seq,0,g,function(){speakAt(i+1,g);});
+}
+function go(i){
+  gen++;
+  if(synth)synth.cancel();
+  idx=Math.max(0,Math.min(units.length-1,i));
+  if(playing){speakAt(idx,gen);}
+  else{mark(idx);}
+}
+function finish(){
+  playing=false;playBtn.textContent='▶';curEl.textContent='播放结束';
+}
+function fullStop(){
+  gen++;playing=false;idx=0;
+  if(synth)synth.cancel();
+  playBtn.textContent='▶';
+  document.querySelectorAll('.reading').forEach(e=>e.classList.remove('reading'));
+  curEl.textContent='准备播放…';countEl.textContent='0 / '+totalArts;pfill.style.width='0%';
+}
+playBtn.onclick=function(){
+  if(!synth){curEl.textContent='浏览器不支持朗读';return;}
+  if(playing){playing=false;gen++;synth.pause();playBtn.textContent='▶';}
+  else{
+    playing=true;playBtn.textContent='⏸';
+    if(synth.paused&&synth.pending!==false){synth.resume();}
+    else{gen++;speakAt(idx>=units.length?0:idx,gen);}
+  }
+};
+document.getElementById('tts-prev').onclick=function(){go(idx-1);};
+document.getElementById('tts-next').onclick=function(){go(idx+1);};
+document.getElementById('tts-stop').onclick=fullStop;
+pbar.onclick=function(e){
+  var r=pbar.getBoundingClientRect();
+  var ratio=Math.max(0,Math.min(1,(e.clientX-r.left)/r.width));
+  go(Math.floor(ratio*units.length));
+};
+openBtn.onclick=function(){
+  var show=bar.style.display==='none';
+  bar.style.display=show?'block':'none';openBtn.style.display=show?'none':'block';
+  if(!show)fullStop();
+};
+countEl.textContent='0 / '+totalArts;
+})();</script>
+
+</body>
+</html>
