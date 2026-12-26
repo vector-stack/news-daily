@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日新闻速览 · 12月27日</title>
+<style>
+:root{--bg:#f7f7f8;--fg:#1a1a1a;--card:#fff;--muted:#888;--muted2:#777;--faint:#aaa;--line:#f0f0f0;--chip:#f0f0f0;--chipfg:#666;--accent:#e5484d;--shadow:0 2px 12px rgba(0,0,0,.05);--border:#e5e5e5;--track:#eee}
+html[data-theme="paper"]{--bg:#F6F1E7;--fg:#3b2f25;--card:#FBF7EE;--muted:#8a7a66;--muted2:#6f6152;--faint:#a99a85;--line:#e8dfcd;--chip:#ece3d1;--chipfg:#6b5a46;--accent:#a0412d;--shadow:0 2px 10px rgba(90,60,20,.08);--border:#e2d7c2;--track:#e8dfcd}
+html[data-theme="green"]{--bg:#CCE8CF;--fg:#222;--card:#e3f2e4;--muted:#55665a;--muted2:#4a574d;--faint:#6f8274;--line:#bcd9bf;--chip:#c2dfc5;--chipfg:#3d4d41;--accent:#c0392b;--shadow:0 2px 10px rgba(30,70,40,.08);--border:#b4d3b7;--track:#bcd9bf}
+html[data-theme="oled"]{--bg:#000;--fg:#d6d6d6;--card:#000;--muted:#8a8a8a;--muted2:#9a9a9a;--faint:#666;--line:#1f1f1f;--chip:#161616;--chipfg:#a0a0a0;--accent:#ff5c61;--shadow:none;--border:#262626;--track:#262626}
+html[data-theme="oled"] section{border:1px solid #1f1f1f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;line-height:1.75;padding-bottom:120px;transition:background .2s,color .2s}
+.top{max-width:680px;margin:0 auto;padding:28px 18px 6px}
+.kicker{font-size:13px;color:var(--accent);font-weight:600;letter-spacing:.08em}
+h1{font-size:26px;margin:6px 0 4px}
+.sub{font-size:13px;color:var(--muted);margin:0}
+.hint{font-size:13px;color:var(--muted);margin:4px 0 0}
+main{max-width:680px;margin:0 auto;padding:0 18px}
+section{background:var(--card);border-radius:16px;padding:18px 18px 10px;margin:18px 0;box-shadow:var(--shadow)}
+section h2{font-size:17px;margin:0 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+article{padding:12px 4px;border-top:1px solid var(--line)}
+section article:first-of-type{border-top:none}
+article h3{font-size:15.5px;font-weight:400;margin:0;line-height:1.8}
+article h3 strong{font-weight:700}
+article .src{color:var(--faint);font-size:13.5px}
+article p.en{font-size:13.5px;color:var(--muted2);margin:8px 0 0;line-height:1.7}
+.meta{display:flex;align-items:center;gap:8px;margin-top:8px}
+.plat{font-size:12px;background:var(--chip);color:var(--chipfg);border-radius:6px;padding:2px 8px}
+.meta a{font-size:13px;color:var(--accent);text-decoration:none}
+.meta a:hover{text-decoration:underline}
+footer{max-width:680px;margin:24px auto 0;padding:0 18px;font-size:12px;color:var(--faint)}
+#theme-switch{max-width:680px;margin:0 auto;padding:12px 18px 0;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+#theme-switch button{font-size:12px;padding:4px 10px;border-radius:999px;cursor:pointer;border:1px solid #ccc}
+#theme-switch button[data-t="default"]{background:#f7f7f8;color:#1a1a1a}
+#theme-switch button[data-t="paper"]{background:#F6F1E7;color:#3b2f25;border-color:#d9ccb3}
+#theme-switch button[data-t="green"]{background:#CCE8CF;color:#222;border-color:#a9cfad}
+#theme-switch button[data-t="oled"]{background:#000;color:#d6d6d6;border-color:#444}
+#theme-switch button.on{outline:2px solid var(--accent);outline-offset:1px}
+</style>
+<script>(function(){var t=(location.search.match(/theme=(\w+)/)||[])[1]||localStorage.getItem("news-theme");if(t&&t!=="default")document.documentElement.dataset.theme=t})()</script>
+</head>
+<body>
+<div id="theme-switch"><button data-t="default">简洁白</button><button data-t="paper">羊皮纸</button><button data-t="green">豆沙绿</button><button data-t="oled">纯黑</button></div>
+<script>(function(){var r=document.documentElement,bs=document.querySelectorAll('#theme-switch button');function mark(){var c=r.dataset.theme||"default";bs.forEach(function(b){b.classList.toggle("on",b.dataset.t===c)})}bs.forEach(function(b){b.onclick=function(){var t=b.dataset.t;if(t==="default")delete r.dataset.theme;else r.dataset.theme=t;localStorage.setItem("news-theme",t);mark()}});mark()})()</script>
+<header class="top">
+  <div class="kicker">新闻速览 · 2026年12月27日 星期日</div>
+  <h1>今日新闻速览</h1>
+  <p class="sub">22 条 · Google 新闻 / Hacker News / BBC / Guardian / Al Jazeera / CNBC 抓取精选 · 中英双语</p>
+  <p class="hint">点右下角按钮可逐条朗读（可切换中文 / 中英）</p>
+<div style="margin-top:10px"><div style="font-size:13px;color:var(--muted);margin-bottom:4px">中英双语口播</div><audio controls preload="metadata" src="news.mp3" style="width:100%;height:40px"></audio></div><p class="hint" style="margin-top:6px"><a href="news.png" style="color:var(--accent)">长图</a> · <a href="../archive.html" style="color:var(--accent)">往期</a></p>
+</header>
+<main>
+<section><h2>AI / 科技</h2>
+<article><h3><strong>日均词元调用量超1200万亿</strong>：<span class="sum">国家数据局称，我国日均词元（Token）调用量已超1200万亿，近半年增长一倍多，将研究出台政策促进词元供给。</span> <span class="src">（央视网）</span></h3><p class="en">China&#x27;s daily token calls have topped 1,200 trillion, more than doubling in six months, and the data bureau will study policies to boost token supply.</p><div class="meta"><span class="plat">央视网</span><a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE9XamdQY2ZfM3A1WEpKNHhXbGpnTzRpN3F0SUU1SHBYUWtnRnUtd2hoSjl1aDJTZTZuZFNkcjVKbjB6TU1wOFMtTEl0X1lEUWdES2pEdXFhLXhPcGhRcml2ODhJTjlJamJFUWlhcGJMdE9wVFBmUnhGUg?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>黑客借AI攻击银企直联账户</strong>：<span class="sum">据财新报道，黑客借助AI攻击多家银企直联支付账户，有企业被盗划数百万元。</span> <span class="src">（财新）</span></h3><p class="en">Caixin reports hackers used AI to attack several bank-enterprise direct payment accounts, with one firm losing millions of yuan.</p><div class="meta"><span class="plat">财新</span><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE94VG8tX2VWOG9mSng5NW1QOEwxMnAzUnBnUDZBMzRIRENUSFdkZzdOd0x5TVVXeUZnamtnV1B3Tm9nSmRBLS1nRmRjM0RnTEcxTENUMWh4RTVoZDUwREZjc1pB?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>美国AI公司大量收购二手书</strong>：<span class="sum">美国多家AI公司被曝大规模收购二手书，扫描后销毁，有公司从韩日等地购入超850吨纸质书，韩国出版界发出警报。</span> <span class="src">（上观）</span></h3><p class="en">US AI firms are reported to buy used books in bulk, scan and destroy them, including over 850 tonnes from Korea and Japan, alarming Korean publishers.</p><div class="meta"><span class="plat">上观</span><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ieTZLeWlaZDlIVEdLcjZYT2NiYU9OeUpTbzBaNXF6SnM2YkZVVWQ4UGE3SURUX1R1MXRlYlNBa0FQUFFaY0QxV2hjSTFhbjAxbko2cGliUHI?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>美国发布新版网络战略</strong>：<span class="sum">美国发布新版网络战略，引入私营企业参与，强化人工智能应用，并把重点放在中国。</span> <span class="src">（RFI）</span></h3><p class="en">The US released a new cyber strategy that brings in private firms, expands AI use and focuses on China.</p><div class="meta"><span class="plat">RFI</span><a href="https://news.google.com/rss/articles/CBMivgNBVV95cUxOdkFmQVhYV0hJdUNEMFFBck5pUVV3WXJVMjgzdDRKY1c3U0ktajR0NnJYalNESG84RGJxNGh6Q3JYN0gyZzg5N21zc2xxV254OUQ2a04tTE4yMUlTX3hoY0dKbUpadnBjSldZUlZiZkNIYU9wcHF0TlRGZDBsYmtiMzlMeGJNUi1PWWd1S2lQdVROVVlMSFRCVFBVNUtzVWptOWs1MVVDSlpGWFVwN3JiTUtobTVZWnBuOTJ6TDVhcV9Fdmk0MUtxWVU5clA3WXdxOTZ5eTdjbkF3UUN2NDZwNF8wMTBHNnhlQ1pSaXBKOTRDdWo3TmdFYko0VWE1ZGhKWlNjakhqSmdLTWk5X0RiTC01SUVEcUVfeVNpa1BoTm5hR3ZYT09TdmZDZkVvMUM2b180YWNFcHFGWUFhVlN4N3hvcWx5bTZXcGFLc3VQalNGSkV4U0pCWmJ3Y0lya1V1OFE2UkFjT1VsYlZBU1ItYzduRUQteTFfcWdCOTY4Z2l3am5ZbVR3ZEZsbUpESGtXekVoV1NLbWtUQlpiQTJCWHhqY0ViNXF3NGx1Mk15NzlQVTdUMTdlcloyRWs5Zw?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>外媒热议中国机器人产业链</strong>：<span class="sum">外媒热议中国正掌握全球机器人竞赛的“钥匙”，日本智库实地探访深圳，称一小时车程内即可配齐机器人配套。</span> <span class="src">（中青在线）</span></h3><p class="en">Foreign media say China holds the key to the global robot race; a Japanese think tank found Shenzhen suppliers all within an hour&#x27;s drive.</p><div class="meta"><span class="plat">中青在线</span><a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE9MSy1wcDl2aXBjd3F4ekE3bnpRaHUweFJGZUNCaXRjR2h4RnRyUmVmRHZZMEQ2TzlLaVRfaHJrSXkxMzJoUVVJVTl1eUtkZVJlX0RsdDlHcmJjZ19Lb1MyOWdra3g3OUdyRmJpVWZnWDZMMkZDNDVKR2daajQ?oc=5" target="_blank">原文 →</a></div></article>
+</section>
+<section><h2>金融市场</h2>
+<article><h3><strong>证监会央行交流稳市机制</strong>：<span class="sum">证监会与央行、国资委、金融监管总局等交流，称将进一步完善资本市场稳市机制，谋划出台更多增量政策。</span> <span class="src">（新浪财经）</span></h3><p class="en">The CSRC met the central bank and other regulators, saying it will improve market-stabilizing mechanisms and plan more incremental policies.</p><div class="meta"><span class="plat">新浪财经</span><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQUdPOUphY2tqQnNxSHZVbE85R2F2YmhMb0dfLVluNFYzLXk2NkJUQ3h2dnV5V2xjQ2t3R1lkcWN4RDRXY25IVlNtU3JZakVIYzl6U213bzYzZk8zSzZBTjZDSTZjRDh3XzRqWE1oYTY2RUdJRFY1c2doaC00VkFlU3EyQnpjYS1STHo0?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>茅台上调2027年代售佣金</strong>：<span class="sum">茅台公布渠道新政，非标产品代售佣金最高档升至8%，经销商由赚差价转向收取服务费。</span> <span class="src">（搜狐网）</span></h3><p class="en">Moutai announced new channel rules: the top consignment commission for non-standard products rises to 8%, with dealers shifting to service fees.</p><div class="meta"><span class="plat">搜狐网</span><a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxPdXdTZDBrU1BoXzAtVTVocUdHOW91cXdnOTdveWNMTWpiamw4bGpMZ1Q0bFd0Yk5xV0x4VHo3TXpCVGFQWXU2NzJFWHZtSjJ3NDN2elNGbzJlelA5aTFhTHFZbTdkUG9sSEQ0X2JwRExnbW1XblhOODROUjB5S1FIWmNXMkpiZw?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>羲禾科技科创板上市首日大涨</strong>：<span class="sum">电广传媒参股公司羲禾科技在科创板上市，收盘股价涨幅超197%。</span> <span class="src">（经济观察网）</span></h3><p class="en">Xihe Technology, partly owned by Hunan TV &amp; Broadcast, listed on the STAR Market and closed up more than 197%.</p><div class="meta"><span class="plat">经济观察网</span><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DdVlnaExxeldOR0RGRGlsazg0RnZPUk5PRHVtOW5jbDYwajFBdUVtd2lQUDl2eW5wMEp0VjZaRlhaaklYNkZYTDhudFBUZUVIVEc5OWRZUlFVZw?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>*ST启环锁定退市周一停牌</strong>：<span class="sum">*ST启环收到深交所终止上市事先告知书，股价11连跌停，股票自12月28日起停牌。</span> <span class="src">（国际金融报）</span></h3><p class="en">*ST Qihuan received a delisting notice from the Shenzhen exchange after 11 straight limit-down days; trading is suspended from December 28.</p><div class="meta"><span class="plat">国际金融报</span><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oUi00emhCZXliRlhuS2FEZlZDLUgxb0NlMFI0emNrbTBHSXBMUndOZ0dfT2ZTdWpuYWJqQ2xLWXNkdVF4YnQwN25jaU9HOWVRY3BaZ1RiZ2dobDFoRTU5X3R0bw?oc=5" target="_blank">原文 →</a></div></article>
+</section>
+<section><h2>国际时政</h2>
+<article><h3><strong>以军称打死黎真主党参谋长</strong>：<span class="sum">以军称在空袭中打死黎巴嫩真主党武装总参谋长。</span> <span class="src">（中国新闻网）</span></h3><p class="en">Israel&#x27;s military says it killed the chief of staff of Lebanon&#x27;s Hezbollah in an air strike.</p><div class="meta"><span class="plat">中国新闻网</span><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE04YjRQcEVmVG55RmFWWmxNRjZJNzYtRGpYUHhmdHp4cUtpXy1zNWRYQTE1cEszTHpzNC0tRDR1SVhaSGI0UlNWY2VUTjc5UmZ0bFE2eVppZ0NpMWw1ZGFPWFRnNXRZdURJ?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>泽连斯基警告俄或再大规模袭击</strong>：<span class="sum">基辅遇袭致1死13伤后，泽连斯基警告俄方可能在下一轮停火前发动大规模打击，扎波罗热和敖德萨也遭袭。</span> <span class="src">（BBC）</span></h3><p class="en">After a Kyiv strike killed one and injured 13, Zelensky warned of possible massive Russian attacks before the next ceasefire.</p><div class="meta"><span class="plat">BBC</span><a href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss" target="_blank">原文 →</a></div></article>
+<article><h3><strong>美军机集结佛州，古巴局势紧张</strong>：<span class="sum">报道称约20架美军空中加油机向佛罗里达集结，特朗普称一两周内决定是否对古巴动武，美官员称属例行行动。</span> <span class="src">（RFI）</span></h3><p class="en">About 20 US tanker aircraft reportedly gathered in Florida; Trump says he will decide within weeks on Cuba, while US officials call it routine.</p><div class="meta"><span class="plat">RFI</span><a href="https://news.google.com/rss/articles/CBMipwNBVV95cUxNdDdGMEZjTjlHS1dmWHFsTGtLb0lDMW5tYjQxNzR5UTJpbm1xYmxCWk9KSWE0NkRvRWV5RlUxWUM3azc5N1dxVWxUU2NNMVdGZ1B1eE1vQm0xUkhVZEI4NGtydC1oYktFUDhvbEJsSkJlajIwa25mMkx4VW5nRjZQZ1BuU2tqNVZJazNrcDY1T0dyem1Pdm1sMUk4cnp0SnZmRTcxRHQxaVJxbkVsdU9wLUJxdmdMSVN5Ti1xblEycHBpSXdxWTZPVHBEMzVwbV96bnpneXVkM1dSNnJBZ3NtSFA4ZEpTcU9MNVAwTnZ6TWpGTk1qQ0Mzb184SEs2cUdRWHNiaEhkNktMYkMxQUxuOXYtYkxWcFRGZFFBSjdWam8za3RqMTlraFFwZjVjakFXLThyY0JpZ3NDTHJPSHBPWnJOMVFhOW5HZ3NIbklOOWNSYUVZaHZUZk0xaG9VdTJRN3VqX3l3UFR0LVVubXdWa0JhTjM3d19jZnBPRFcweWx1YzV1ZkZfTVAyR3JRbVY1ajcxM2pZcTRweEdweEQ0d0NMM190cmc?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>利雅得遭导弹碎片致2死</strong>：<span class="sum">导弹碎片在利雅得造成两名女性死亡，为10月以来该市首次与冲突相关的死亡，也门战事趋于激烈。</span> <span class="src">（半岛电视台）</span></h3><p class="en">Missile debris killed two women in Riyadh, the first conflict-related deaths there since October, as Yemen fighting intensifies.</p><div class="meta"><span class="plat">半岛电视台</span><a href="https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss" target="_blank">原文 →</a></div></article>
+<article><h3><strong>普京下令2027年大规模征兵</strong>：<span class="sum">普京下令2027年进行十年来第二大规模征兵，人数比今年多10%。</span> <span class="src">（美国之音）</span></h3><p class="en">Putin ordered the second-largest conscription in a decade for 2027, 10% more than this year.</p><div class="meta"><span class="plat">美国之音</span><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNTnVCNF9ucGg1VjVwS1ltcDBNVnJQNzhybXd3WkFVUmNaVG1VWkI1QTZqdTNJRE56aUxyeXRjV3MyQkJRYnUxblh3YXVjVW1SN0E2STBQSTBjY0lPMjZPZ2REdnpVdzlScVZOamotdW1PUUJ2NEpPYzVSWGhmdEpkS25YYW90czUtUmZzMW5zZUFFRGVua19XZEttckVlOENUalZOaWVScWU2R2hv0gGvAUFVX3lxTE83RnU5MjlzbERLUFEwYUJsSFdQMDZTckVadXc5VHlWbFIwNk9aS3dNMER0M0pCUENJZGs4NE55M3ZhWlptUEN5eVBjN3BjSUtrcWZFUkVfTjVBMmxFaG5hV096QzZlb051bm1adzZLZXZpVzViOTZVa0VZalNmejQtUXd1QXMwaGV2b2VKcU1BRVJxaTRBM01xV1NnUmNSV09qb1RndkdITEFMM3ZYaHc?oc=5" target="_blank">原文 →</a></div></article>
+</section>
+<section><h2>社会民生</h2>
+<article><h3><strong>巴西养老院圣诞火灾致14死</strong>：<span class="sum">巴西南部一家养老院在圣诞节发生火灾，造成至少14人死亡、8人受伤。</span> <span class="src">（SWI swissinfo.ch）</span></h3><p class="en">A Christmas Day fire at a retirement home in southern Brazil killed at least 14 people and injured eight.</p><div class="meta"><span class="plat">SWI swissinfo.ch</span><a href="https://news.google.com/rss/articles/CBMi_AFBVV95cUxQOTdSSExmXzhQZUhtZVIwRjFxY3FJR2V5bkVjY2dpUU1VaENXUTJTTElRVG5tcG5jUmxQQnNxYmxNbTFxNTdDSElnSUotdTJJRWozN1pORDFpaVhxY2dVcFFyT1hMbnF5aTJvZi1sbi1KT3JPZk14ZjFuaWZzcnVoYmx5bXlSSDJRdU9HOV95UmtOYXp1bkotUzE4SUJvNThLeFM5STVMSi1Iclpic3ZMRi0yemUxano0YTRmMHdPeDlSSVRLQ01EU2MxdG1jVEZJTXd5SEJTWDkzcjBVa09zRm9ndTB2eE1YM081WXpfekttVkZHajJ1MVhCeFc?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>京冀首条跨省地铁开通</strong>：<span class="sum">北京地铁22号线通车，首次连通京冀，燕郊到北京CBD约37分钟。</span> <span class="src">（联合早报）</span></h3><p class="en">Beijing&#x27;s Line 22 opened as the first metro link between Beijing and Hebei, with Yanjiao about 37 minutes from the CBD.</p><div class="meta"><span class="plat">联合早报</span><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1pVGI0b2d5RGZHOXpYN2NJUThqaG4zTjJLam9kbHFua0RtQUxOWGVUM0c2eUVKMHkxV1phYUNYdUFPNnlKa01kYWxvR3ZVeURyS3ZBRnB6bXFBYjJNaWpWNTViXzdHWmxvWFJV?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>子弹库帛书三卷终合璧</strong>：<span class="sum">流失美国约80年的《四时令》回归祖国，子弹库战国帛书三卷全部集齐。</span> <span class="src">（上观）</span></h3><p class="en">The Silk Manuscript lost to the US for about 80 years has returned, reuniting all three Zidanku scrolls.</p><div class="meta"><span class="plat">上观</span><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sUkJXRTc2VDZ2Y2ZhSzdXZFBIM01OdTltekxjbXU0TXUzRHhENHR2YkQ2SmRsa0ZFZ0tiblZzWXRRd0I3SElNWm4zcV9qaTRSZGRtWTlBUGpldw?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>仓颉输入法发明人朱邦复去世</strong>：<span class="sum">被称为“中文电脑之父”的仓颉输入法发明人朱邦复去世，享年89岁。</span> <span class="src">（联合早报）</span></h3><p class="en">Chu Bong-foo, inventor of the Cangjie input method and called the father of Chinese computing, has died at 89.</p><div class="meta"><span class="plat">联合早报</span><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE5zRkRHbjJjTVBZeG5Gck9oV1FuaFFkSE5oS2ZILUVsMTFoc2IwN0NQeEJyNzR2ekhqY0tlbS1DbDViUnk4cWJhbFVlcGhWTFRGdXl4aDFRVmEwbGxlMlV6T0pOYnRpWmhqekdZ?oc=5" target="_blank">原文 →</a></div></article>
+</section>
+<section><h2>文娱体育</h2>
+<article><h3><strong>HBO剧版《哈利·波特》首播</strong>：<span class="sum">HBO剧版《哈利·波特与魔法石》豆瓣开分8.8分，不及电影版，网友评价分歧；罗琳回应斯内普演员争议。</span> <span class="src">（澎湃新闻）</span></h3><p class="en">HBO&#x27;s Harry Potter series opened at 8.8 on Douban, below the films, with split reactions; Rowling defended the Snape casting.</p><div class="meta"><span class="plat">澎湃新闻</span><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tZnhjaWhkcVFyQWxDdkNFSldHQW8zR2ZvcUFSbGhMdDJnUVkzSlVRd2h3R1ExNjJNckt3ZHhGZ0c4QnBZZWg5NUxWTEJ1MzZDV3p1ek5wNk1aVXVkRFc0NQ?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>绿军大胜热火46分</strong>：<span class="sum">凯尔特人狂胜热火46分，创圣诞大战历史分差第二大纪录，取得11连胜。</span> <span class="src">（新浪体育）</span></h3><p class="en">The Celtics beat the Heat by 46, the second-largest margin in Christmas Day history, extending their winning streak to 11.</p><div class="meta"><span class="plat">新浪体育</span><a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNVWJfUmdkSDFtVHV3WkdWSHlubm9Ub3JfSFZ4Yjl4TWxEYnV6aTE4RF9WMjhWVTZKN0JmdFE2WTcwQnJGeXpLMGo1M0VtMXBHeDFzV1FMbUlXMUpzUVA3eDF0NEVKcUJGR1ZmamRXZDlUMTcyYy1ma2RwNUlNM3Y2Y0EyUkI?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>王楚钦助魏桥晋级乒超决赛</strong>：<span class="sum">王楚钦助山东魏桥晋级乒超男团决赛，称临近奥运明年非常关键，希望以表现建立进入2028年的信心。</span> <span class="src">（澎湃新闻）</span></h3><p class="en">Wang Chuqin helped Shandong Weiqiao reach the Chinese Super League team final, calling next year crucial on the road to 2028.</p><div class="meta"><span class="plat">澎湃新闻</span><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XWENMd0d2ZktRY0QwTHk1ek5ZNEJVMTZ4ODlPTFVNY0FUX3Q4cVFMSXhpQ0t6QlFJSW1YVGkxTlBxN2ZrVFRhak9PTHZvcEJCN3Y2bmRCZEgyQVVnekhJZQ?oc=5" target="_blank">原文 →</a></div></article>
+<article><h3><strong>中超冬窗元旦开启</strong>：<span class="sum">中超转会窗口将于2027年1月1日开启，俱乐部需在3月2日前完成注册。</span> <span class="src">（北京日报）</span></h3><p class="en">The Chinese Super League transfer window opens on January 1, 2027; clubs must complete registrations by March 2.</p><div class="meta"><span class="plat">北京日报</span><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxPbHZ6MDRqQ1BIOFRieGlrai1sVm5GZWlNUDhYVExjdDEzdkhuLUpoaDRld195ekl5amdfTWliOE1SU3RXbk5hcGl1WmZYMTRBY3djd19CZm9pc3hWbkhEbjdPakg2WFlScHZySzUwMHIxZ1hjajZRek5zTUxKUzRwNg?oc=5" target="_blank">原文 →</a></div></article>
+</section>
+</main>
+<footer>数据来源：Google 新闻 / Hacker News / BBC / Guardian / Al Jazeera / CNBC，每日 07:30 生成</footer>
+<style>
+#tts-bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;
+ background:var(--card);border:1px solid var(--border);border-radius:14px;
+ padding:10px 14px;box-shadow:0 4px 20px rgba(0,0,0,.15);font-size:15px}
+#tts-row1{display:flex;align-items:center;gap:6px}
+#tts-bar button.tbtn{flex:0 0 auto;width:42px;height:42px;border-radius:50%;border:none;
+ background:var(--accent);color:#fff;font-size:17px;cursor:pointer}
+#tts-bar button.tbtn.ghost{background:#888}
+#tts-count{font-size:12px;color:var(--muted,#888);white-space:nowrap}
+#tts-bar select{font-size:12px;padding:6px 2px;border-radius:8px;border:1px solid var(--border,#e5e5e5);
+ background:var(--bg,#fff);color:inherit;margin-left:auto;max-width:64px}
+#tts-pbar{height:8px;border-radius:4px;background:var(--track,#eee);margin:10px 0 6px;cursor:pointer}
+#tts-pfill{height:100%;width:0%;border-radius:4px;background:var(--accent)}
+#tts-cur{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--muted,#666)}
+.reading{outline:3px solid var(--accent);outline-offset:2px;border-radius:8px}
+
+</style>
+
+<div id="tts-bar" style="display:none">
+ <div id="tts-row1">
+  <button class="tbtn" id="tts-prev" title="上一条">⏮</button>
+  <button class="tbtn" id="tts-play" title="播放/暂停">▶</button>
+  <button class="tbtn" id="tts-next" title="下一条">⏭</button>
+  <button class="tbtn ghost" id="tts-stop" title="停止">■</button>
+  <span id="tts-count">0 / 0</span>
+  <select id="tts-speed" title="语速">
+   <option value="0.8">0.8x</option><option value="1" selected>1x</option>
+   <option value="1.25">1.25x</option><option value="1.5">1.5x</option>
+  </select>
+  <select id="tts-mode" title="语言"><option value="zh">中文</option><option value="both">中英</option></select>
+ </div>
+ <div id="tts-pbar"><div id="tts-pfill"></div></div>
+ <div id="tts-cur">准备播放…</div>
+</div>
+<button id="tts-open" style="position:fixed;right:16px;bottom:16px;z-index:9999;width:56px;height:56px;border-radius:50%;border:none;background:#e5484d;color:#fff;font-size:24px;box-shadow:0 4px 16px rgba(0,0,0,.25);cursor:pointer" title="朗读">🔊</button>
+
+
+<script>(function(){
+var bar=document.getElementById('tts-bar'),openBtn=document.getElementById('tts-open'),
+    playBtn=document.getElementById('tts-play'),modeSel=document.getElementById('tts-mode'),
+    speedSel=document.getElementById('tts-speed'),curEl=document.getElementById('tts-cur'),
+    countEl=document.getElementById('tts-count'),pfill=document.getElementById('tts-pfill'),
+    pbar=document.getElementById('tts-pbar');
+var synth=window.speechSynthesis,idx=0,playing=false,zhVoice=null,gen=0;
+// 播放序列：按文档顺序，每个 section 先读组标题(h2)再读其 articles
+var units=[];
+var secs=document.querySelectorAll('section');
+if(secs.length>0){
+document.querySelectorAll('section').forEach(function(sec){
+  var h=sec.querySelector('h2');
+  if(h){
+    var ht=h.textContent.trim().replace(/([A-Za-z])(\d)/,'$1，$2');
+    units.push({el:h,kind:'h',zh:ht,en:''});
+  }
+  sec.querySelectorAll('article').forEach(function(a){
+    var t=texts(a);units.push({el:a,kind:'a',zh:t.zh,en:t.en});
+  });
+});
+}else{
+units=[...document.querySelectorAll('article')].map(function(a){var t=texts(a);return {el:a,kind:'a',zh:t.zh,en:t.en};});
+}
+var totalArts=units.filter(u=>u.kind==='a').length;
+function pickVoice(){
+  var vs=synth.getVoices().filter(v=>v.lang&&v.lang.toLowerCase().indexOf('zh')===0);
+  zhVoice=vs.find(v=>v.lang.toLowerCase().indexOf('cn')>0)||vs[0]||null;
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;}
+function texts(a){
+  var zh=(a.querySelector('h3')||{}).textContent||'';
+  var en=(a.querySelector('p.en')||{}).textContent||'';
+  return {zh:zh.trim(),en:en.trim()};
+}
+function utter(t,lang,voice,done){
+  var u=new SpeechSynthesisUtterance(t);u.lang=lang;u.rate=parseFloat(speedSel.value)||1;
+  if(voice)u.voice=voice;
+  u.onend=done;u.onerror=done;synth.speak(u);
+}
+function mark(i){
+  document.querySelectorAll('.reading').forEach(e=>e.classList.remove('reading'));
+  var u=units[i];if(!u)return;
+  u.el.classList.add('reading');
+  u.el.scrollIntoView({behavior:'smooth',block:'center'});
+  curEl.textContent=u.zh||u.en;
+  var artsDone=units.slice(0,i+1).filter(x=>x.kind==='a').length;
+  countEl.textContent=artsDone+' / '+totalArts;
+  pfill.style.width=((i+1)/units.length*100).toFixed(1)+'%';
+}
+function speakSeq(seq,k,g,done){
+  if(g!==gen||!playing)return;
+  if(k>=seq.length){done();return;}
+  var s=seq[k];
+  utter(s.t,s.lang,s.v,function(){speakSeq(seq,k+1,g,done);});
+}
+function speakAt(i,g){
+  if(g!==gen||!playing)return;
+  if(i>=units.length){finish();return;}
+  idx=i;mark(i);
+  var u=units[i];
+  var seq=(modeSel.value==='both'&&u.en&&u.en!==u.zh)
+    ?[{t:u.zh,lang:'zh-CN',v:zhVoice},{t:u.en,lang:'en-US',v:null}]
+    :[{t:u.zh||u.en,lang:'zh-CN',v:zhVoice}];
+  speakSeq(seq,0,g,function(){speakAt(i+1,g);});
+}
+function go(i){
+  gen++;
+  if(synth)synth.cancel();
+  idx=Math.max(0,Math.min(units.length-1,i));
+  if(playing){speakAt(idx,gen);}
+  else{mark(idx);}
+}
+function finish(){
+  playing=false;playBtn.textContent='▶';curEl.textContent='播放结束';
+}
+function fullStop(){
+  gen++;playing=false;idx=0;
+  if(synth)synth.cancel();
+  playBtn.textContent='▶';
+  document.querySelectorAll('.reading').forEach(e=>e.classList.remove('reading'));
+  curEl.textContent='准备播放…';countEl.textContent='0 / '+totalArts;pfill.style.width='0%';
+}
+playBtn.onclick=function(){
+  if(!synth){curEl.textContent='浏览器不支持朗读';return;}
+  if(playing){playing=false;gen++;synth.pause();playBtn.textContent='▶';}
+  else{
+    playing=true;playBtn.textContent='⏸';
+    if(synth.paused&&synth.pending!==false){synth.resume();}
+    else{gen++;speakAt(idx>=units.length?0:idx,gen);}
+  }
+};
+document.getElementById('tts-prev').onclick=function(){go(idx-1);};
+document.getElementById('tts-next').onclick=function(){go(idx+1);};
+document.getElementById('tts-stop').onclick=fullStop;
+pbar.onclick=function(e){
+  var r=pbar.getBoundingClientRect();
+  var ratio=Math.max(0,Math.min(1,(e.clientX-r.left)/r.width));
+  go(Math.floor(ratio*units.length));
+};
+openBtn.onclick=function(){
+  var show=bar.style.display==='none';
+  bar.style.display=show?'block':'none';openBtn.style.display=show?'none':'block';
+  if(!show)fullStop();
+};
+countEl.textContent='0 / '+totalArts;
+})();</script>
+
+</body>
+</html>
